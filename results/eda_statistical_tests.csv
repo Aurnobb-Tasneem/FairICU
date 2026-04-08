@@ -1,0 +1,21 @@
+Feature,U-Statistic,p-value,Effect Size (r),Significant (Bonferroni),Direction
+sao2_min,370693.0,9.642622022798894e-24,0.30080727370982707,✅ Yes,↓ Lower in Deteriorated
+respiration_std,199886.0,2.253673464405682e-23,0.29857547158224595,✅ Yes,↑ Higher in Deteriorated
+respiration_max,200157.5,2.730398773414193e-23,0.29762274473061345,✅ Yes,↑ Higher in Deteriorated
+sao2_range,201918.5,2.1753946819329366e-22,0.2914431794056599,✅ Yes,↑ Higher in Deteriorated
+respiration_range,203804.0,1.8628465325220315e-21,0.28482672828686373,✅ Yes,↑ Higher in Deteriorated
+sao2_std,210864.0,4.187961536268006e-18,0.2600523210215758,✅ Yes,↑ Higher in Deteriorated
+respiration_mean,226387.0,6.9505629878770376e-12,0.20558020714352132,✅ Yes,↑ Higher in Deteriorated
+sao2_mean,343434.0,7.784635926050073e-12,0.20515209415678415,✅ Yes,↓ Lower in Deteriorated
+heartrate_mean,234857.5,4.4822959092810956e-09,0.17585618210943899,✅ Yes,↑ Higher in Deteriorated
+heartrate_max,238510.5,5.3758971960706336e-08,0.16303735636721572,✅ Yes,↑ Higher in Deteriorated
+respiration_last,241553.5,3.469106190557071e-07,0.15235909555867866,✅ Yes,↑ Higher in Deteriorated
+heartrate_min,242287.0,5.82538401288208e-07,0.14978515395399195,✅ Yes,↑ Higher in Deteriorated
+heartrate_last,244189.5,1.807319390995232e-06,0.14310904774687994,✅ Yes,↑ Higher in Deteriorated
+sao2_last,325217.5,1.9726337399583725e-06,0.14122815790350973,✅ Yes,↓ Lower in Deteriorated
+apachescore,249705.5,3.453504594563749e-05,0.12375272614980792,✅ Yes,↑ Higher in Deteriorated
+lab_paco2_max,266758.0,0.010357167216539136,0.06391340888474817,❌ No,↑ Higher in Deteriorated
+n_vital_measurements,265806.0,0.023634059644208418,0.06725409383043568,❌ No,↑ Higher in Deteriorated
+heartrate_range,270846.0,0.09821724673008367,0.04956811470620748,❌ No,↑ Higher in Deteriorated
+lab_paco2_mean,276303.0,0.22242420411152253,0.030418831356819886,❌ No,↑ Higher in Deteriorated
+lab_paco2_last,278812.5,0.3825769296052214,0.02161268758454793,❌ No,↑ Higher in Deteriorated

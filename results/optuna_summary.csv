@@ -1,0 +1,4 @@
+model,best_auc_cv,n_trials
+XGBoost,0.8342354080451623,50
+LightGBM,0.8377894743948351,50
+Random Forest,0.8343205448153206,50

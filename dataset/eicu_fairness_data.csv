@@ -1,0 +1,1537 @@
+patientunitstayid,gender,gender_numeric,age_numeric,age_group,ethnicity,deterioration_label
+229383,Male,0,60.0,56-65,Caucasian,0
+2695180,Male,0,69.0,66-75,Caucasian,1
+1171473,Female,1,60.0,56-65,Caucasian,0
+1179671,Male,0,39.0,18-40,African American,1
+1835048,Male,0,67.0,66-75,Caucasian,1
+1998890,Male,0,73.0,66-75,African American,1
+1294380,Male,0,66.0,66-75,Native American,0
+1359918,Male,0,83.0,76+,Caucasian,1
+1736753,Male,0,67.0,66-75,Caucasian,1
+3145787,Male,0,77.0,76+,Caucasian,0
+1212475,Female,1,81.0,76+,Caucasian,1
+589909,Male,0,34.0,18-40,Caucasian,1
+1507417,Male,0,56.0,56-65,African American,1
+1605725,Female,1,72.0,66-75,Caucasian,0
+2752622,Female,1,81.0,76+,Caucasian,1
+1253494,Female,1,30.0,18-40,African American,1
+2842748,Female,1,84.0,76+,Caucasian,0
+1474690,Male,0,77.0,76+,Asian,0
+1056912,Female,1,76.0,76+,African American,1
+2990225,Female,1,82.0,76+,Caucasian,1
+2056364,Male,0,71.0,66-75,African American,0
+2056365,Male,0,71.0,66-75,African American,0
+2621632,Female,1,64.0,56-65,Caucasian,1
+2646210,Male,0,62.0,56-65,Caucasian,1
+2875586,Male,0,82.0,76+,Caucasian,1
+2580677,Female,1,86.0,76+,Caucasian,0
+1794248,Female,1,41.0,41-55,Other/Unknown,1
+1351888,Male,0,59.0,56-65,Caucasian,0
+1335511,Male,0,84.0,76+,Caucasian,0
+1106162,Male,0,76.0,76+,Caucasian,0
+1433842,Female,1,86.0,76+,Caucasian,1
+1081591,Female,1,78.0,76+,Caucasian,1
+3047675,Female,1,45.0,41-55,Caucasian,0
+958719,Male,0,34.0,18-40,Caucasian,0
+958720,Male,0,34.0,18-40,Caucasian,0
+205061,Male,0,78.0,76+,Caucasian,0
+2482439,Female,1,70.0,66-75,Caucasian,1
+1081610,Female,1,76.0,76+,Caucasian,1
+1483029,Male,0,56.0,56-65,African American,0
+2687268,Male,0,59.0,56-65,Caucasian,1
+205096,Female,1,46.0,41-55,Caucasian,0
+942382,Female,1,90.0,76+,Caucasian,0
+3334456,Male,0,55.0,41-55,Caucasian,1
+155961,Female,1,57.0,56-65,Caucasian,1
+1827129,Male,0,60.0,56-65,Caucasian,1
+147784,Female,1,60.0,56-65,Hispanic,1
+1671497,Male,0,35.0,18-40,Caucasian,0
+1466698,Male,0,77.0,76+,Caucasian,1
+2793829,Male,0,67.0,66-75,Asian,1
+663910,Female,1,78.0,76+,Caucasian,1
+2859392,Male,0,68.0,66-75,Caucasian,0
+1106309,Female,1,90.0,76+,Caucasian,1
+336272,Female,1,67.0,66-75,Caucasian,0
+2597268,Male,0,67.0,66-75,Caucasian,0
+2982293,Female,1,82.0,76+,Caucasian,1
+1769880,Female,1,90.0,76+,Caucasian,1
+237983,Female,1,79.0,76+,Caucasian,1
+3023263,Male,0,83.0,76+,Caucasian,0
+3088802,Male,0,46.0,41-55,Caucasian,1
+3334564,Male,0,51.0,41-55,Caucasian,1
+2392486,Female,1,75.0,66-75,Caucasian,0
+1786286,Male,0,68.0,66-75,African American,1
+2826676,Male,0,68.0,66-75,Caucasian,0
+2310584,Female,1,68.0,66-75,Caucasian,0
+852423,Female,1,79.0,76+,Caucasian,0
+1532382,Male,0,62.0,56-65,African American,0
+2441710,Female,1,55.0,41-55,Caucasian,1
+1098223,Male,0,77.0,76+,Caucasian,0
+1090033,Male,0,79.0,76+,Caucasian,1
+1090039,Male,0,77.0,76+,Caucasian,0
+1065468,Female,1,67.0,66-75,Caucasian,1
+524799,Female,1,33.0,18-40,African American,0
+2580992,Male,0,32.0,18-40,Caucasian,1
+2728472,Male,0,54.0,41-55,Caucasian,1
+3146265,Female,1,77.0,76+,Caucasian,1
+2761246,Male,0,69.0,66-75,Caucasian,0
+393769,Female,1,52.0,41-55,African American,1
+3138091,Male,0,48.0,41-55,Other/Unknown,1
+3138092,Male,0,48.0,41-55,Other/Unknown,1
+3154481,Male,0,71.0,66-75,Caucasian,1
+1073738,Female,1,70.0,66-75,African American,1
+369237,Male,0,44.0,41-55,Asian,1
+2523738,Female,1,71.0,66-75,Caucasian,0
+2794087,Female,1,55.0,41-55,Caucasian,1
+2081387,Male,0,54.0,41-55,Caucasian,1
+926316,Female,1,78.0,76+,Caucasian,1
+926317,Female,1,78.0,76+,Caucasian,1
+926319,Female,1,78.0,76+,Caucasian,1
+418417,Female,1,57.0,56-65,Caucasian,1
+967281,Female,1,83.0,76+,Caucasian,1
+2892403,Male,0,69.0,66-75,Caucasian,0
+2892404,Male,0,69.0,66-75,Caucasian,0
+262775,Male,0,48.0,41-55,Native American,1
+369273,Male,0,58.0,56-65,Caucasian,0
+1114748,Male,0,78.0,76+,Caucasian,1
+1147520,Female,1,67.0,66-75,Hispanic,0
+2687617,Male,0,19.0,18-40,Caucasian,1
+1131143,Female,1,78.0,76+,Caucasian,0
+393867,Male,0,52.0,41-55,Caucasian,1
+156308,Male,0,87.0,76+,Caucasian,1
+1270422,Female,1,58.0,56-65,Caucasian,1
+1155753,Female,1,49.0,41-55,Caucasian,0
+1573545,Male,0,77.0,76+,Caucasian,0
+1573546,Male,0,77.0,76+,Caucasian,1
+533168,Male,0,78.0,76+,Hispanic,0
+1843889,Female,1,58.0,56-65,African American,1
+1204914,Female,1,34.0,18-40,Caucasian,0
+2826931,Male,0,79.0,76+,Caucasian,1
+2032312,Female,1,62.0,56-65,Caucasian,1
+2687675,Male,0,36.0,18-40,Hispanic,1
+3154626,Male,0,76.0,76+,Caucasian,0
+2630349,Male,0,90.0,76+,Caucasian,1
+2745039,Male,0,58.0,56-65,Caucasian,0
+2220764,Male,0,62.0,56-65,Caucasian,0
+910051,Male,0,67.0,66-75,Caucasian,1
+1303268,Female,1,72.0,66-75,African American,1
+1327852,Male,0,26.0,18-40,Hispanic,0
+1311473,Female,1,75.0,66-75,Caucasian,1
+525046,Female,1,38.0,18-40,Other/Unknown,1
+1180412,Male,0,83.0,76+,Caucasian,0
+3351297,Male,0,52.0,41-55,African American,0
+2016011,Male,0,42.0,41-55,Caucasian,1
+1278738,Male,0,60.0,56-65,Caucasian,1
+975646,Female,1,73.0,66-75,Caucasian,0
+2827046,Male,0,24.0,18-40,Caucasian,0
+2687785,Male,0,72.0,66-75,Caucasian,0
+688938,Female,1,71.0,66-75,Caucasian,1
+1803053,Male,0,55.0,41-55,African American,0
+1164093,Male,0,49.0,41-55,Caucasian,0
+1073984,Female,1,47.0,41-55,Caucasian,1
+893771,Male,0,66.0,66-75,Caucasian,1
+975692,Female,1,56.0,56-65,Hispanic,1
+2589516,Male,0,51.0,41-55,Caucasian,1
+1835858,Male,0,67.0,66-75,Caucasian,0
+1794908,Male,0,69.0,66-75,Other/Unknown,0
+1229669,Female,1,56.0,56-65,Caucasian,1
+2581351,Female,1,53.0,41-55,Caucasian,0
+467819,Male,0,88.0,76+,Hispanic,1
+2712431,Male,0,83.0,76+,Hispanic,1
+1713012,Male,0,36.0,18-40,Caucasian,0
+942967,Male,0,90.0,76+,Caucasian,1
+1557373,Female,1,84.0,76+,Caucasian,0
+1065859,Female,1,90.0,76+,Caucasian,1
+2696071,Male,0,64.0,56-65,Caucasian,0
+3031944,Male,0,75.0,66-75,African American,0
+1827722,Male,0,37.0,18-40,Other/Unknown,1
+2794381,Male,0,83.0,76+,Caucasian,0
+2597776,Male,0,84.0,76+,Caucasian,1
+2597777,Male,0,84.0,76+,Caucasian,1
+3138448,Male,0,26.0,18-40,African American,1
+664474,Male,0,64.0,56-65,Caucasian,1
+2597803,Female,1,74.0,66-75,Caucasian,1
+2818995,Male,0,68.0,66-75,Hispanic,1
+222133,Male,0,84.0,76+,Caucasian,0
+3138488,Male,0,36.0,18-40,Other/Unknown,0
+361404,Female,1,53.0,41-55,African American,1
+2737087,Female,1,78.0,76+,Hispanic,1
+2753471,Male,0,62.0,56-65,Hispanic,0
+3343295,Male,0,47.0,41-55,African American,1
+312258,Male,0,53.0,41-55,Caucasian,1
+2450383,Female,1,65.0,56-65,Caucasian,1
+2958288,Female,1,86.0,76+,Caucasian,1
+2958289,Female,1,86.0,76+,Caucasian,0
+2958290,Female,1,86.0,76+,Caucasian,0
+3204052,Male,0,56.0,56-65,Caucasian,1
+2876381,Male,0,68.0,66-75,Caucasian,1
+426975,Male,0,69.0,66-75,Hispanic,1
+426976,Male,0,69.0,66-75,Hispanic,1
+1098722,Female,1,78.0,76+,Caucasian,1
+1852395,Male,0,71.0,66-75,Caucasian,1
+295916,Female,1,90.0,76+,Caucasian,0
+197617,Female,1,69.0,66-75,Caucasian,1
+2589698,Female,1,85.0,76+,Caucasian,1
+1090567,Male,0,76.0,76+,Caucasian,1
+3130379,Female,1,41.0,41-55,Caucasian,1
+1295372,Female,1,46.0,41-55,African American,1
+2081807,Male,0,49.0,41-55,Caucasian,1
+1680400,Male,0,54.0,41-55,Caucasian,0
+230427,Male,0,73.0,66-75,Asian,0
+2622491,Male,0,51.0,41-55,Caucasian,1
+2606115,Male,0,64.0,56-65,Caucasian,0
+1795109,Male,0,53.0,41-55,Caucasian,0
+2868265,Male,0,79.0,76+,Caucasian,0
+508973,Female,1,87.0,76+,Hispanic,0
+2794541,Male,0,85.0,76+,Caucasian,0
+2761777,Male,0,83.0,76+,Caucasian,1
+345142,Female,1,77.0,76+,Caucasian,1
+2016313,Male,0,73.0,66-75,Caucasian,0
+1352773,Male,0,82.0,76+,Caucasian,1
+1074253,Female,1,90.0,76+,Caucasian,1
+2499670,Female,1,52.0,41-55,Caucasian,1
+2712662,Male,0,41.0,41-55,Hispanic,1
+205928,Female,1,56.0,56-65,Caucasian,0
+1770612,Male,0,72.0,66-75,African American,0
+1057910,Female,1,51.0,41-55,Asian,1
+2114686,Female,1,84.0,76+,Caucasian,1
+304256,Male,0,31.0,18-40,Caucasian,1
+853131,Male,0,57.0,56-65,Caucasian,1
+869526,Male,0,34.0,18-40,African American,1
+2245791,Male,0,53.0,41-55,Caucasian,1
+2696352,Female,1,69.0,66-75,Caucasian,0
+2622629,Male,0,89.0,76+,Caucasian,1
+2778278,Male,0,89.0,76+,Hispanic,0
+1713320,Male,0,65.0,56-65,Caucasian,1
+1057967,Female,1,67.0,66-75,African American,1
+2860223,Male,0,56.0,56-65,Caucasian,1
+222408,Male,0,82.0,76+,Caucasian,1
+2335944,Female,1,60.0,56-65,Caucasian,0
+2786504,Male,0,39.0,18-40,Caucasian,1
+2786505,Male,0,39.0,18-40,Caucasian,1
+2786506,Male,0,39.0,18-40,Caucasian,1
+1066190,Female,1,68.0,66-75,Caucasian,1
+1590480,Male,0,52.0,41-55,Caucasian,0
+2630865,Male,0,56.0,56-65,Caucasian,1
+1115347,Female,1,90.0,76+,Caucasian,1
+1754323,Male,0,82.0,76+,Caucasian,0
+246997,Male,0,62.0,56-65,Caucasian,0
+1492182,Female,1,77.0,76+,Caucasian,0
+3351763,Female,1,62.0,56-65,Caucasian,1
+1066202,Female,1,81.0,76+,,0
+2442461,Male,0,22.0,18-40,Caucasian,0
+1795300,Male,0,90.0,76+,Other/Unknown,1
+156906,Female,1,52.0,41-55,Caucasian,1
+3146987,Male,0,74.0,66-75,Hispanic,1
+1598701,Female,1,81.0,76+,Caucasian,0
+3163373,Male,0,57.0,56-65,African American,0
+3163374,Male,0,57.0,56-65,African American,0
+2475260,Male,0,27.0,18-40,Caucasian,0
+1721605,Female,1,75.0,66-75,Caucasian,1
+3220742,Male,0,84.0,76+,Caucasian,1
+378120,Female,1,51.0,41-55,African American,1
+443664,Female,1,43.0,41-55,Hispanic,1
+1811733,Male,0,69.0,66-75,Caucasian,1
+2565399,Male,0,51.0,41-55,African American,1
+2565400,Male,0,51.0,41-55,African American,1
+197921,Female,1,67.0,66-75,Caucasian,1
+976171,Male,0,68.0,66-75,African American,1
+165173,Male,0,61.0,56-65,Caucasian,0
+550209,Female,1,43.0,41-55,Caucasian,0
+1090889,Female,1,78.0,76+,Caucasian,1
+1008970,Male,0,49.0,41-55,Caucasian,0
+2065738,Male,0,75.0,66-75,,1
+2819402,Male,0,66.0,66-75,Caucasian,1
+3155276,Male,0,75.0,66-75,Caucasian,0
+1664335,Male,0,43.0,41-55,Caucasian,1
+2843984,Male,0,32.0,18-40,Hispanic,0
+157016,Female,1,23.0,18-40,Caucasian,1
+312665,Female,1,54.0,41-55,Caucasian,1
+2860378,Female,1,36.0,18-40,Caucasian,0
+3155299,Female,1,35.0,18-40,Caucasian,1
+3237226,Female,1,63.0,56-65,Caucasian,1
+1058166,Male,0,50.0,41-55,African American,1
+2614646,Male,0,40.0,18-40,Caucasian,1
+1058174,Female,1,65.0,56-65,Caucasian,1
+2778495,Male,0,64.0,56-65,Other/Unknown,0
+288133,Male,0,79.0,76+,Caucasian,0
+2418055,Female,1,75.0,66-75,Caucasian,1
+1582472,Female,1,90.0,76+,Caucasian,0
+1746313,Female,1,90.0,76+,Caucasian,1
+2631050,Female,1,56.0,56-65,Caucasian,1
+2770318,Male,0,56.0,56-65,Caucasian,1
+3327376,Male,0,56.0,56-65,Caucasian,1
+173458,Female,1,68.0,66-75,Caucasian,0
+411036,Female,1,54.0,41-55,African American,0
+1664412,Male,0,89.0,76+,Caucasian,0
+1516976,Female,1,26.0,18-40,African American,0
+2737587,Male,0,84.0,76+,Caucasian,1
+2885054,Male,0,22.0,18-40,Caucasian,0
+370128,Male,0,67.0,,,1
+3237333,Male,0,73.0,66-75,Caucasian,1
+1582555,Female,1,76.0,76+,Caucasian,0
+1115614,Female,1,90.0,76+,Caucasian,1
+214497,Female,1,42.0,41-55,African American,1
+214519,Female,1,58.0,56-65,Caucasian,0
+2360838,Female,1,22.0,18-40,Caucasian,0
+2303500,Female,1,63.0,56-65,Caucasian,0
+910865,Male,0,46.0,41-55,Caucasian,0
+624150,Female,1,54.0,41-55,Caucasian,1
+3048982,Male,0,83.0,76+,Caucasian,1
+3130903,Male,0,70.0,66-75,Caucasian,1
+2893348,Male,0,68.0,66-75,Caucasian,0
+1091111,Female,1,90.0,76+,Caucasian,0
+788008,Male,0,82.0,76+,African American,1
+788009,Male,0,82.0,76+,African American,0
+1254957,Female,1,64.0,56-65,Caucasian,1
+796205,Male,0,56.0,56-65,Caucasian,1
+1590842,Female,1,36.0,18-40,Caucasian,0
+1091133,Male,0,77.0,76+,Caucasian,1
+1820234,Female,1,52.0,41-55,Caucasian,1
+3155533,Male,0,82.0,76+,Caucasian,1
+468560,Male,0,29.0,18-40,Other/Unknown,1
+2819666,Male,0,28.0,18-40,Caucasian,1
+1271379,Male,0,72.0,66-75,African American,0
+755286,Male,0,57.0,56-65,Caucasian,0
+1443414,Male,0,30.0,18-40,African American,0
+2573914,Female,1,80.0,76+,Caucasian,0
+1599068,Female,1,90.0,76+,Caucasian,1
+599651,Male,0,61.0,56-65,Caucasian,0
+2360939,Female,1,60.0,56-65,Caucasian,1
+1287791,Female,1,90.0,76+,Caucasian,0
+2860661,Male,0,78.0,76+,Hispanic,1
+976505,Female,1,52.0,41-55,African American,0
+2737792,Male,0,84.0,76+,Caucasian,0
+1099398,Male,0,78.0,76+,Caucasian,0
+2557586,Male,0,52.0,41-55,Caucasian,0
+1263251,Male,0,73.0,66-75,African American,0
+2606739,Female,1,84.0,76+,Caucasian,1
+976535,Male,0,34.0,18-40,Hispanic,1
+1558170,Female,1,64.0,56-65,Caucasian,1
+3212957,Male,0,80.0,76+,Caucasian,0
+1705630,Male,0,52.0,41-55,Caucasian,1
+722596,Male,0,79.0,76+,Caucasian,1
+3352230,Male,0,41.0,41-55,African American,1
+1156775,Female,1,79.0,76+,African American,0
+263850,Male,0,62.0,56-65,Caucasian,0
+2721454,Male,0,62.0,56-65,Caucasian,1
+968367,Female,1,86.0,76+,Caucasian,1
+2795183,Male,0,73.0,66-75,Caucasian,0
+3237558,Male,0,81.0,76+,Caucasian,0
+2426565,Female,1,59.0,56-65,Caucasian,1
+3090122,Male,0,77.0,76+,Caucasian,1
+1672915,Male,0,72.0,66-75,Caucasian,1
+337621,Male,0,50.0,41-55,Caucasian,1
+2983640,Male,0,59.0,56-65,African American,0
+3114713,Male,0,83.0,76+,Caucasian,1
+313055,Male,0,53.0,41-55,Caucasian,0
+1853162,Male,0,67.0,66-75,African American,0
+157427,Male,0,73.0,66-75,Caucasian,0
+2672387,Female,1,36.0,18-40,Caucasian,0
+2729735,Male,0,87.0,76+,Caucasian,1
+3352333,Male,0,72.0,66-75,Caucasian,1
+2705166,Male,0,76.0,76+,Caucasian,1
+1451800,Female,1,19.0,18-40,African American,0
+640795,Male,0,75.0,66-75,Caucasian,1
+640796,Male,0,75.0,66-75,Caucasian,0
+2639649,Female,1,72.0,66-75,Caucasian,0
+2713393,Male,0,90.0,76+,Caucasian,1
+1058611,Female,1,70.0,66-75,Caucasian,1
+1812280,Male,0,85.0,76+,Caucasian,1
+2754365,Male,0,60.0,56-65,Caucasian,1
+403279,Female,1,52.0,41-55,African American,0
+444241,Female,1,35.0,18-40,Hispanic,1
+976722,Male,0,80.0,76+,Caucasian,1
+1066837,Female,1,68.0,66-75,Caucasian,0
+1607519,Female,1,52.0,41-55,Caucasian,1
+2598769,Male,0,59.0,56-65,Other/Unknown,1
+1845109,Female,1,74.0,66-75,Caucasian,0
+2688891,Male,0,27.0,18-40,Caucasian,1
+2164616,Male,0,74.0,66-75,African American,1
+976781,Female,1,68.0,66-75,Caucasian,1
+976782,Female,1,68.0,66-75,Caucasian,0
+329635,Male,0,59.0,56-65,Caucasian,1
+1525675,Male,0,69.0,66-75,Other/Unknown,0
+1075126,Female,1,78.0,76+,African American,1
+1107902,Male,0,79.0,76+,Caucasian,0
+3098570,Male,0,57.0,56-65,Caucasian,0
+3139532,Male,0,78.0,76+,Caucasian,0
+1173453,Male,0,65.0,56-65,Hispanic,1
+1124305,Female,1,78.0,76+,Caucasian,0
+296926,Male,0,66.0,66-75,Caucasian,1
+296927,Male,0,66.0,66-75,Caucasian,0
+198627,Female,1,47.0,41-55,Caucasian,1
+198628,Female,1,47.0,41-55,Caucasian,1
+198629,Female,1,47.0,41-55,Caucasian,0
+1247212,Male,0,34.0,18-40,Hispanic,1
+3205101,Male,0,90.0,76+,Caucasian,0
+190446,Female,1,60.0,56-65,Caucasian,0
+1550318,Female,1,33.0,18-40,Caucasian,0
+395257,Female,1,33.0,18-40,Other/Unknown,0
+1771521,Female,1,87.0,76+,Caucasian,1
+518155,Male,0,83.0,76+,Hispanic,0
+3139600,Male,0,74.0,66-75,Caucasian,1
+1820689,Female,1,72.0,66-75,Caucasian,1
+3155988,Female,1,37.0,18-40,Caucasian,1
+2672664,Male,0,34.0,18-40,Caucasian,0
+2623519,Male,0,81.0,76+,Caucasian,0
+1189921,Male,0,36.0,18-40,Caucasian,0
+1746977,Male,0,61.0,56-65,Caucasian,1
+3098657,Male,0,53.0,41-55,Caucasian,1
+165928,Female,1,87.0,76+,Caucasian,0
+165929,Female,1,87.0,76+,Caucasian,1
+1116202,Female,1,90.0,76+,Caucasian,1
+2861097,Male,0,72.0,66-75,Caucasian,0
+3131438,Female,1,80.0,76+,Caucasian,0
+2795570,Male,0,65.0,56-65,Hispanic,1
+534579,Male,0,79.0,76+,Caucasian,0
+2558003,Male,0,71.0,66-75,Caucasian,0
+575545,Female,1,66.0,66-75,Caucasian,0
+395323,Male,0,43.0,41-55,Caucasian,0
+2566203,Female,1,66.0,66-75,Caucasian,1
+755774,Female,1,66.0,66-75,Caucasian,0
+2607173,Male,0,52.0,41-55,Caucasian,1
+223303,Male,0,32.0,18-40,Caucasian,0
+837709,Male,0,57.0,56-65,Caucasian,1
+264276,Male,0,37.0,18-40,Native American,1
+1091677,Female,1,76.0,76+,Caucasian,0
+2893929,Male,0,58.0,56-65,Hispanic,0
+2803818,Female,1,63.0,56-65,Hispanic,1
+2091116,Male,0,70.0,66-75,Caucasian,1
+3139700,Male,0,77.0,76+,Caucasian,1
+608373,Male,0,57.0,56-65,Caucasian,1
+608375,Male,0,57.0,56-65,Caucasian,0
+2787456,Female,1,38.0,18-40,Hispanic,0
+1255562,Female,1,57.0,56-65,Hispanic,0
+2902156,Male,0,55.0,41-55,Caucasian,1
+583821,Female,1,90.0,76+,Caucasian,0
+3057805,Female,1,79.0,76+,Caucasian,0
+3057806,Female,1,79.0,76+,Caucasian,0
+403605,Male,0,33.0,18-40,African American,1
+3156122,Female,1,63.0,56-65,Caucasian,1
+1083557,Female,1,78.0,76+,Caucasian,0
+1550501,Female,1,36.0,18-40,Caucasian,0
+968871,Female,1,88.0,76+,Caucasian,0
+2558122,Male,0,53.0,41-55,Caucasian,1
+2607275,Female,1,75.0,66-75,Caucasian,1
+2574532,Male,0,57.0,56-65,Caucasian,1
+2894029,Female,1,55.0,41-55,Caucasian,0
+2869455,Female,1,50.0,41-55,Caucasian,1
+2689235,Female,1,55.0,41-55,Asian,1
+297175,Male,0,61.0,56-65,Caucasian,1
+1067235,Female,1,65.0,56-65,Caucasian,0
+2803940,Male,0,47.0,41-55,Caucasian,1
+1067237,Male,0,55.0,41-55,Other/Unknown,1
+264423,Male,0,48.0,41-55,Native American,0
+592106,Male,0,78.0,76+,African American,1
+592107,Male,0,78.0,76+,African American,1
+592108,Male,0,78.0,76+,African American,0
+379119,Male,0,42.0,41-55,Caucasian,0
+1788165,Male,0,67.0,66-75,Caucasian,1
+1788166,Male,0,67.0,66-75,Caucasian,1
+2812171,Male,0,45.0,41-55,Asian,1
+2812202,Male,0,90.0,76+,Caucasian,1
+190764,Female,1,53.0,41-55,Caucasian,0
+1182006,Female,1,90.0,76+,Caucasian,0
+2492731,Female,1,70.0,66-75,Caucasian,1
+2189631,Male,0,86.0,76+,Caucasian,1
+1263937,Male,0,71.0,66-75,Caucasian,0
+977218,Female,1,89.0,76+,Caucasian,1
+297291,Male,0,20.0,18-40,Other/Unknown,1
+1845580,Male,0,51.0,41-55,Caucasian,0
+2804045,Male,0,33.0,18-40,African American,1
+837984,Male,0,43.0,41-55,Caucasian,0
+2787683,Male,0,90.0,76+,Caucasian,1
+887140,Male,0,55.0,41-55,Caucasian,1
+158056,Male,0,39.0,18-40,Caucasian,0
+1059195,Female,1,65.0,56-65,Caucasian,1
+1739131,Male,0,31.0,18-40,Caucasian,0
+2419068,Male,0,36.0,18-40,Hispanic,0
+2492811,Female,1,63.0,56-65,Caucasian,1
+2492812,Female,1,63.0,56-65,Caucasian,1
+2607501,Male,0,34.0,18-40,Caucasian,0
+436624,Male,0,85.0,76+,Hispanic,1
+1665435,Female,1,67.0,66-75,Caucasian,0
+1829278,Male,0,52.0,41-55,African American,1
+1673638,Male,0,72.0,66-75,Caucasian,1
+960943,Female,1,90.0,76+,Caucasian,1
+1116592,Male,0,77.0,76+,Caucasian,1
+3148216,Male,0,61.0,56-65,Caucasian,0
+141765,Female,1,87.0,76+,Caucasian,0
+2853320,Female,1,83.0,76+,Caucasian,0
+1591761,Male,0,64.0,56-65,African American,0
+3140049,Male,0,72.0,66-75,Caucasian,1
+2714092,Male,0,32.0,18-40,Caucasian,1
+2853358,Female,1,65.0,56-65,Caucasian,1
+2361839,Female,1,77.0,76+,Caucasian,1
+3115505,Female,1,42.0,41-55,Caucasian,1
+272886,Male,0,76.0,76+,Native American,1
+363006,Female,1,28.0,18-40,Caucasian,0
+2525696,Female,1,64.0,56-65,Other/Unknown,1
+420354,Male,0,68.0,66-75,Caucasian,0
+1575432,Female,1,87.0,76+,Caucasian,1
+1600008,Male,0,52.0,41-55,Caucasian,0
+3353113,Male,0,50.0,41-55,Caucasian,1
+2599455,Female,1,57.0,56-65,Caucasian,0
+207393,Female,1,57.0,56-65,Caucasian,0
+2828835,Male,0,62.0,56-65,Caucasian,1
+387623,Male,0,70.0,66-75,Caucasian,1
+1116712,Female,1,76.0,76+,Caucasian,0
+223787,Male,0,83.0,76+,Caucasian,1
+281132,Male,0,65.0,56-65,Caucasian,1
+3344942,Female,1,63.0,56-65,Caucasian,0
+3344943,Female,1,63.0,56-65,Caucasian,0
+1034813,Male,0,41.0,41-55,Caucasian,1
+2705983,Male,0,25.0,18-40,Caucasian,0
+485952,Female,1,21.0,18-40,Hispanic,0
+3140159,Male,0,75.0,66-75,African American,1
+2583107,Female,1,82.0,76+,Caucasian,0
+1485382,Male,0,71.0,66-75,Caucasian,0
+756295,Female,1,63.0,56-65,Caucasian,0
+1837638,Male,0,71.0,66-75,Caucasian,1
+3172946,Male,0,55.0,41-55,African American,0
+2714202,Male,0,59.0,56-65,Caucasian,1
+2804325,Female,1,84.0,76+,Caucasian,0
+1657457,Male,0,67.0,66-75,Caucasian,0
+2493041,Female,1,70.0,66-75,Caucasian,1
+969334,Female,1,53.0,41-55,Caucasian,0
+3238529,Male,0,72.0,66-75,Caucasian,0
+961164,Female,1,84.0,76+,Caucasian,0
+3115660,Female,1,61.0,56-65,Caucasian,1
+2747029,Male,0,90.0,76+,Caucasian,1
+3205786,Male,0,65.0,56-65,Caucasian,0
+1559197,Female,1,63.0,56-65,Caucasian,1
+1247906,Female,1,71.0,66-75,Caucasian,1
+1813166,Male,0,84.0,76+,Caucasian,1
+379570,Female,1,30.0,18-40,African American,1
+1682105,Female,1,53.0,41-55,African American,1
+1297084,Male,0,72.0,66-75,African American,1
+2681532,Male,0,73.0,66-75,Caucasian,1
+2714303,Male,0,28.0,18-40,Hispanic,0
+3033795,Male,0,52.0,41-55,Caucasian,0
+264901,Male,0,81.0,76+,Caucasian,0
+3246790,Male,0,81.0,76+,Caucasian,0
+1256137,Male,0,48.0,41-55,Caucasian,0
+3132106,Male,0,83.0,76+,Caucasian,1
+1059533,Female,1,67.0,66-75,Caucasian,0
+453326,Male,0,85.0,76+,Hispanic,1
+1788623,Male,0,60.0,56-65,Other/Unknown,0
+1501907,Male,0,19.0,18-40,Caucasian,0
+3148506,Male,0,54.0,41-55,Caucasian,1
+289502,Female,1,62.0,56-65,Caucasian,0
+1272544,Male,0,77.0,76+,Caucasian,0
+1600230,Male,0,45.0,41-55,Caucasian,0
+174826,Female,1,64.0,56-65,Caucasian,0
+1772266,Male,0,75.0,66-75,Caucasian,0
+2575089,Male,0,28.0,18-40,Hispanic,0
+322290,Male,0,63.0,56-65,Caucasian,0
+1657586,Male,0,47.0,41-55,Caucasian,0
+1608445,Male,0,73.0,66-75,Caucasian,1
+436993,Male,0,79.0,76+,Hispanic,1
+1067786,Female,1,58.0,56-65,African American,0
+1968908,Male,0,47.0,41-55,Caucasian,1
+961295,Female,1,67.0,66-75,Caucasian,1
+3140371,Male,0,71.0,66-75,Caucasian,1
+494366,Female,1,82.0,76+,Hispanic,1
+3230503,Male,0,72.0,66-75,Caucasian,0
+1461035,Female,1,24.0,18-40,Caucasian,0
+1821487,Male,0,64.0,56-65,African American,0
+1059638,Male,0,74.0,66-75,African American,1
+2861910,Male,0,20.0,18-40,Caucasian,0
+1215338,Male,0,59.0,56-65,Caucasian,1
+3214193,Male,0,21.0,18-40,Caucasian,1
+1756030,Male,0,62.0,56-65,Caucasian,0
+2689919,Male,0,90.0,76+,Caucasian,1
+469890,Male,0,81.0,76+,Hispanic,0
+1584003,Female,1,22.0,18-40,Caucasian,1
+3025797,Male,0,85.0,76+,Caucasian,0
+2075529,Female,1,67.0,66-75,Caucasian,1
+3140490,Male,0,59.0,56-65,African American,1
+1837963,Male,0,87.0,76+,Caucasian,1
+1837964,Male,0,87.0,76+,Caucasian,1
+387984,Female,1,74.0,66-75,Caucasian,1
+1133463,Male,0,76.0,76+,Caucasian,1
+969631,Male,0,76.0,76+,Caucasian,1
+961440,Male,0,65.0,56-65,African American,1
+961441,Male,0,65.0,56-65,African American,1
+3238816,Male,0,40.0,18-40,Hispanic,1
+674731,Female,1,68.0,66-75,Caucasian,0
+1141676,Female,1,86.0,76+,Caucasian,1
+3009480,Male,0,69.0,66-75,African American,0
+166864,Male,0,51.0,41-55,Caucasian,0
+3066852,Male,0,30.0,18-40,Caucasian,1
+1444850,Female,1,35.0,18-40,Caucasian,0
+1846269,Male,0,85.0,76+,Caucasian,0
+232447,Male,0,40.0,18-40,Caucasian,1
+1805312,Male,0,83.0,76+,Caucasian,1
+3140613,Male,0,54.0,41-55,Caucasian,0
+977927,Male,0,68.0,66-75,African American,0
+887817,Female,1,80.0,76+,Caucasian,0
+633866,Female,1,26.0,18-40,African American,0
+2714634,Male,0,35.0,18-40,Hispanic,1
+896028,Male,0,64.0,56-65,Caucasian,1
+3099676,Male,0,65.0,56-65,Caucasian,1
+3124262,Male,0,63.0,56-65,Caucasian,0
+2616371,Female,1,37.0,18-40,Caucasian,1
+2419768,Female,1,89.0,76+,Caucasian,1
+1731644,Male,0,74.0,66-75,Caucasian,1
+1731654,Male,0,80.0,76+,Caucasian,0
+306247,Female,1,62.0,56-65,Caucasian,0
+2559053,Female,1,84.0,76+,Caucasian,1
+1289294,Male,0,77.0,76+,Caucasian,1
+3034194,Male,0,56.0,56-65,Caucasian,0
+3132505,Female,1,61.0,56-65,Caucasian,1
+1059935,Male,0,76.0,76+,African American,1
+1059936,Male,0,76.0,76+,African American,1
+3148909,Male,0,62.0,56-65,Caucasian,0
+773231,Female,1,47.0,41-55,Caucasian,0
+568432,Female,1,62.0,56-65,Caucasian,0
+2829425,Male,0,69.0,66-75,Caucasian,1
+232562,Female,1,81.0,76+,Caucasian,0
+978037,Male,0,63.0,56-65,Caucasian,1
+2870391,Male,0,68.0,66-75,Caucasian,0
+453764,Female,1,58.0,56-65,African American,1
+2124939,Male,0,85.0,76+,,0
+1109136,Male,0,78.0,76+,Caucasian,1
+1117332,Female,1,78.0,76+,Caucasian,0
+1658004,Female,1,59.0,56-65,Caucasian,1
+650415,Male,0,66.0,66-75,Caucasian,1
+1854640,Male,0,55.0,41-55,African American,1
+650416,Male,0,66.0,66-75,Caucasian,0
+650417,Male,0,66.0,66-75,Caucasian,1
+1068212,Female,1,71.0,66-75,Caucasian,0
+167093,Female,1,17.0,18-40,Caucasian,0
+158906,Female,1,57.0,56-65,Caucasian,0
+1060026,Female,1,79.0,76+,Other/Unknown,1
+3148997,Male,0,73.0,66-75,Caucasian,0
+1567943,Male,0,83.0,76+,Caucasian,1
+3132615,Female,1,68.0,66-75,Caucasian,1
+994512,Female,1,54.0,41-55,Caucasian,0
+3001552,Male,0,90.0,76+,Caucasian,1
+675037,Male,0,83.0,76+,Caucasian,1
+3345634,Male,0,61.0,56-65,African American,1
+2788588,Female,1,54.0,41-55,Caucasian,0
+1248493,Female,1,88.0,76+,Caucasian,1
+1821939,Female,1,80.0,76+,Caucasian,1
+3149046,Female,1,71.0,66-75,Caucasian,0
+2305273,Female,1,73.0,66-75,Caucasian,1
+2436357,Female,1,50.0,41-55,Caucasian,0
+257287,Male,0,70.0,66-75,Caucasian,1
+2764039,Male,0,45.0,41-55,Caucasian,0
+3083539,Male,0,78.0,76+,Caucasian,1
+3149078,Male,0,56.0,56-65,Caucasian,0
+3329305,Male,0,72.0,66-75,Caucasian,1
+3058972,Female,1,82.0,76+,Caucasian,0
+1813792,Male,0,53.0,41-55,Caucasian,0
+838945,Male,0,67.0,66-75,Caucasian,0
+3075364,Female,1,63.0,56-65,Caucasian,1
+1830188,Female,1,76.0,76+,Caucasian,0
+445750,Male,0,90.0,76+,Hispanic,1
+1502521,Female,1,34.0,18-40,Caucasian,0
+3083578,Female,1,41.0,41-55,African American,1
+3206460,Male,0,40.0,18-40,Hispanic,1
+3132737,Male,0,55.0,41-55,African American,1
+1592666,Male,0,87.0,76+,Caucasian,0
+224606,Female,1,76.0,76+,Caucasian,1
+1191262,Male,0,79.0,76+,African American,0
+3239262,Male,0,88.0,76+,Caucasian,0
+1682793,Female,1,72.0,66-75,Caucasian,1
+2764138,Male,0,74.0,66-75,Caucasian,0
+1592685,Male,0,55.0,41-55,Caucasian,1
+3067246,Male,0,70.0,66-75,Caucasian,1
+2821497,Female,1,64.0,56-65,Caucasian,1
+2813307,Female,1,30.0,18-40,Caucasian,1
+1174911,Male,0,88.0,76+,Caucasian,1
+1772933,Male,0,81.0,76+,Caucasian,1
+1731977,Male,0,67.0,66-75,Other/Unknown,1
+2870678,Male,0,63.0,56-65,Caucasian,1
+380316,Female,1,39.0,18-40,Caucasian,1
+3124638,Female,1,89.0,76+,Caucasian,0
+2837926,Male,0,20.0,18-40,Hispanic,1
+1568171,Male,0,84.0,76+,Caucasian,1
+1633707,Male,0,64.0,56-65,Caucasian,1
+3067309,Female,1,75.0,66-75,Caucasian,1
+634295,Male,0,36.0,18-40,Other/Unknown,1
+2608568,Female,1,82.0,76+,Caucasian,0
+634297,Male,0,36.0,18-40,Other/Unknown,1
+3132859,Female,1,49.0,41-55,Caucasian,0
+3124669,Male,0,54.0,41-55,Caucasian,0
+1732031,Female,1,86.0,76+,Other/Unknown,1
+1568200,Male,0,52.0,41-55,Caucasian,1
+2010574,Male,0,53.0,41-55,Caucasian,0
+839120,Female,1,87.0,76+,Caucasian,1
+757201,Male,0,90.0,76+,Caucasian,1
+1224149,Male,0,89.0,76+,Hispanic,1
+2584022,Female,1,40.0,18-40,Caucasian,0
+3141080,Male,0,87.0,76+,African American,1
+1748443,Male,0,49.0,41-55,Caucasian,1
+2330077,Female,1,64.0,56-65,Caucasian,1
+2133477,Male,0,77.0,76+,Caucasian,1
+249328,Male,0,87.0,76+,Caucasian,0
+1568247,Male,0,78.0,76+,Caucasian,1
+970239,Male,0,74.0,66-75,Caucasian,0
+2739712,Female,1,66.0,66-75,Hispanic,1
+2715137,Female,1,36.0,18-40,Caucasian,0
+2903553,Male,0,86.0,76+,Asian,1
+2141699,Male,0,67.0,66-75,Caucasian,1
+2436616,Female,1,64.0,56-65,Caucasian,1
+3116577,Female,1,53.0,41-55,Caucasian,1
+2764328,Female,1,81.0,76+,Caucasian,1
+3223097,Male,0,73.0,66-75,Caucasian,0
+1101375,Female,1,79.0,76+,Caucasian,0
+2707013,Female,1,90.0,76+,Hispanic,0
+2461255,Male,0,22.0,18-40,Caucasian,0
+978518,Male,0,87.0,76+,Caucasian,1
+970328,Female,1,87.0,76+,Caucasian,1
+1625701,Female,1,46.0,41-55,Caucasian,0
+691814,Female,1,62.0,56-65,Caucasian,1
+1068646,Female,1,57.0,56-65,Caucasian,1
+2428517,Female,1,54.0,41-55,Caucasian,1
+3157608,Male,0,39.0,18-40,Caucasian,1
+1781359,Male,0,59.0,56-65,Caucasian,1
+1674875,Female,1,78.0,76+,Caucasian,1
+1740411,Male,0,59.0,56-65,Caucasian,1
+1576578,Male,0,64.0,56-65,Caucasian,1
+3231363,Male,0,79.0,76+,Caucasian,1
+151179,Female,1,59.0,56-65,Caucasian,1
+380558,Male,0,22.0,18-40,Caucasian,1
+1191583,Female,1,77.0,76+,Caucasian,1
+913057,Female,1,89.0,76+,Caucasian,1
+1814180,Female,1,77.0,76+,Other/Unknown,1
+1773222,Female,1,63.0,56-65,Caucasian,0
+2805423,Male,0,82.0,76+,Caucasian,0
+962227,Female,1,49.0,41-55,Caucasian,1
+2895549,Male,0,47.0,41-55,Caucasian,1
+2887358,Female,1,48.0,41-55,Hispanic,0
+2215634,Male,0,71.0,66-75,African American,0
+2870997,Male,0,62.0,56-65,Hispanic,0
+3075813,Male,0,83.0,76+,Caucasian,1
+192233,Female,1,55.0,41-55,Caucasian,1
+1076979,Female,1,75.0,66-75,Caucasian,1
+593654,Male,0,63.0,56-65,Caucasian,0
+2486007,Female,1,82.0,76+,Caucasian,1
+1117947,Male,0,79.0,76+,Caucasian,1
+2821884,Male,0,75.0,66-75,Other/Unknown,1
+2993915,Male,0,53.0,41-55,Other/Unknown,1
+257802,Male,0,70.0,66-75,Caucasian,0
+3346187,Male,0,55.0,41-55,Caucasian,1
+3149587,Male,0,26.0,18-40,Caucasian,1
+2846485,Male,0,59.0,56-65,Caucasian,1
+1642265,Male,0,64.0,56-65,Caucasian,1
+2125600,Male,0,74.0,66-75,Caucasian,0
+2903847,Male,0,80.0,76+,Caucasian,1
+2608936,Male,0,57.0,56-65,Caucasian,0
+2838313,Male,0,77.0,76+,Caucasian,1
+1363755,Female,1,79.0,76+,Caucasian,1
+1732397,Male,0,75.0,66-75,Caucasian,1
+1568559,Female,1,72.0,66-75,Caucasian,1
+2420527,Female,1,41.0,41-55,Caucasian,1
+2264884,Male,0,70.0,66-75,Caucasian,1
+1724218,Male,0,71.0,66-75,Caucasian,1
+2600767,Male,0,90.0,76+,Caucasian,0
+1437505,Male,0,31.0,18-40,Caucasian,0
+1650500,Male,0,61.0,56-65,Caucasian,1
+2600791,Male,0,19.0,18-40,Caucasian,1
+1593179,Female,1,39.0,18-40,Caucasian,1
+216950,Female,1,46.0,41-55,African American,1
+216951,Female,1,46.0,41-55,African American,1
+2879352,Female,1,73.0,66-75,Other/Unknown,0
+2592641,Male,0,63.0,56-65,Caucasian,1
+3157896,Male,0,21.0,18-40,African American,0
+1298314,Male,0,55.0,41-55,Caucasian,1
+1576845,Female,1,37.0,18-40,Caucasian,0
+2879373,Female,1,78.0,76+,Other/Unknown,1
+3133333,Male,0,67.0,66-75,Caucasian,1
+3157910,Male,0,61.0,56-65,Caucasian,0
+733082,Female,1,68.0,66-75,Caucasian,1
+2469796,Female,1,63.0,56-65,Caucasian,1
+3076005,Female,1,86.0,76+,Caucasian,0
+176050,Male,0,56.0,56-65,Caucasian,0
+225206,Female,1,90.0,76+,Caucasian,1
+225207,Female,1,90.0,76+,Caucasian,1
+454584,Female,1,63.0,56-65,African American,1
+1494982,Female,1,25.0,18-40,African American,1
+2781128,Male,0,28.0,18-40,Caucasian,1
+2691019,Male,0,72.0,66-75,Other/Unknown,1
+249805,Female,1,29.0,18-40,Caucasian,0
+1069005,Female,1,59.0,56-65,Asian,1
+2133970,Male,0,79.0,76+,Caucasian,1
+3100629,Male,0,70.0,66-75,Caucasian,1
+1757145,Male,0,22.0,18-40,Caucasian,1
+1118171,Male,0,76.0,76+,Caucasian,1
+970720,Female,1,83.0,76+,Caucasian,0
+2879465,Male,0,45.0,41-55,Caucasian,0
+3035113,Female,1,64.0,56-65,Caucasian,1
+1478653,Male,0,84.0,76+,Caucasian,1
+1290248,Male,0,79.0,76+,Hispanic,1
+2682904,Male,0,77.0,76+,Caucasian,0
+3133465,Male,0,83.0,76+,Caucasian,1
+2707485,Male,0,85.0,76+,Caucasian,1
+2854941,Male,0,69.0,66-75,Caucasian,0
+1560608,Male,0,65.0,56-65,African American,0
+2199589,Male,0,68.0,66-75,Caucasian,1
+3207230,Male,0,72.0,66-75,Caucasian,1
+1069119,Female,1,76.0,76+,Caucasian,1
+3207237,Female,1,76.0,76+,Caucasian,1
+3207238,Female,1,76.0,76+,Caucasian,1
+3223634,Male,0,87.0,76+,Caucasian,1
+602216,Male,0,40.0,18-40,Caucasian,1
+2396286,Female,1,74.0,66-75,Caucasian,1
+2396287,Female,1,74.0,66-75,Caucasian,0
+3149953,Female,1,81.0,76+,Caucasian,0
+1437826,Female,1,74.0,66-75,African American,1
+2805897,Male,0,82.0,76+,Caucasian,0
+1192076,Male,0,51.0,41-55,Caucasian,0
+692382,Male,0,74.0,66-75,Caucasian,1
+2740390,Male,0,67.0,66-75,Caucasian,1
+1093806,Female,1,77.0,76+,Caucasian,1
+979122,Female,1,52.0,41-55,African American,1
+2150580,Male,0,47.0,41-55,Caucasian,1
+2855098,Male,0,75.0,66-75,Caucasian,1
+3150018,Male,0,73.0,66-75,Caucasian,0
+3133636,Male,0,59.0,56-65,Caucasian,1
+381129,Female,1,73.0,66-75,Caucasian,0
+3150025,Male,0,75.0,66-75,Caucasian,1
+2363597,Female,1,61.0,56-65,Caucasian,1
+2740440,Male,0,65.0,56-65,Caucasian,0
+250073,Male,0,58.0,56-65,Caucasian,1
+479455,Female,1,24.0,18-40,Other/Unknown,1
+2011360,Male,0,63.0,56-65,Caucasian,1
+970978,Female,1,70.0,66-75,Caucasian,1
+2552038,Female,1,73.0,66-75,Caucasian,1
+970984,Female,1,56.0,56-65,Asian,1
+405746,Female,1,51.0,41-55,African American,0
+209139,Male,0,62.0,56-65,Caucasian,1
+585971,Male,0,73.0,66-75,Caucasian,0
+1093888,Male,0,78.0,76+,Caucasian,0
+2085133,Male,0,56.0,56-65,Caucasian,1
+2085134,Male,0,56.0,56-65,Caucasian,0
+2085136,Male,0,56.0,56-65,Caucasian,1
+2511125,Female,1,67.0,66-75,Caucasian,1
+2724119,Female,1,68.0,66-75,Caucasian,1
+2838819,Male,0,58.0,56-65,Caucasian,1
+979241,Male,0,77.0,76+,Caucasian,0
+151867,Male,0,44.0,41-55,Caucasian,0
+520522,Female,1,62.0,56-65,Other/Unknown,1
+3027283,Male,0,74.0,66-75,Caucasian,1
+3027284,Male,0,74.0,66-75,Caucasian,1
+151900,Female,1,66.0,66-75,Caucasian,0
+2093411,Female,1,26.0,18-40,Caucasian,0
+2011495,Male,0,50.0,41-55,Caucasian,1
+618867,Female,1,54.0,41-55,Hispanic,1
+856437,Male,0,75.0,66-75,Caucasian,0
+176504,Male,0,87.0,76+,Caucasian,1
+2847097,Male,0,76.0,76+,Asian,1
+1134986,Male,0,77.0,76+,Caucasian,1
+1749391,Male,0,89.0,76+,Caucasian,1
+1569178,Male,0,86.0,76+,Caucasian,1
+971171,Female,1,90.0,76+,Caucasian,1
+1692067,Male,0,56.0,56-65,African American,1
+1855917,Male,0,68.0,66-75,Caucasian,1
+1855918,Male,0,68.0,66-75,Caucasian,1
+3346866,Male,0,50.0,41-55,Caucasian,1
+184757,Female,1,81.0,76+,Caucasian,0
+971201,Female,1,90.0,76+,Caucasian,1
+1118668,Female,1,77.0,76+,Caucasian,1
+3035600,Female,1,71.0,66-75,Caucasian,0
+3035601,Female,1,71.0,66-75,Caucasian,0
+2822610,Male,0,56.0,56-65,Caucasian,1
+1036759,Female,1,52.0,41-55,Caucasian,1
+3199448,Male,0,63.0,56-65,African American,1
+3199449,Male,0,63.0,56-65,African American,1
+1593818,Female,1,58.0,56-65,Caucasian,0
+3068380,Male,0,36.0,18-40,Caucasian,0
+332253,Male,0,45.0,41-55,Caucasian,0
+1839583,Male,0,62.0,56-65,Other/Unknown,1
+2347487,Female,1,61.0,56-65,Caucasian,1
+3060213,Female,1,64.0,56-65,Caucasian,0
+913910,Female,1,63.0,56-65,Caucasian,1
+1569285,Male,0,66.0,66-75,Caucasian,0
+2609672,Female,1,90.0,76+,Caucasian,0
+569865,Male,0,64.0,56-65,Caucasian,1
+1831437,Male,0,71.0,66-75,African American,1
+807440,Female,1,85.0,76+,Caucasian,1
+807441,Female,1,85.0,76+,Caucasian,1
+2462225,Female,1,65.0,56-65,Caucasian,1
+2167318,Male,0,70.0,66-75,Caucasian,0
+2167319,Male,0,70.0,66-75,Caucasian,1
+2167320,Male,0,70.0,66-75,Caucasian,1
+2740764,Male,0,55.0,41-55,Other/Unknown,0
+2748974,Male,0,66.0,66-75,Caucasian,0
+758325,Male,0,64.0,56-65,Other/Unknown,0
+1774133,Male,0,70.0,66-75,Caucasian,1
+758327,Male,0,64.0,56-65,Other/Unknown,0
+963136,Female,1,65.0,56-65,Caucasian,1
+389703,Female,1,72.0,66-75,African American,1
+2560585,Female,1,87.0,76+,Caucasian,0
+1716814,Male,0,67.0,66-75,African American,1
+356949,Male,0,23.0,18-40,Caucasian,1
+1626712,Female,1,41.0,41-55,Caucasian,1
+2724441,Female,1,60.0,56-65,Caucasian,1
+176730,Male,0,72.0,66-75,Caucasian,1
+2216546,Male,0,59.0,56-65,Caucasian,0
+1806949,Male,0,52.0,41-55,African American,1
+1151591,Male,0,82.0,76+,Caucasian,1
+1151592,Male,0,82.0,76+,Caucasian,0
+2683496,Male,0,60.0,56-65,Caucasian,0
+741995,Male,0,79.0,76+,Caucasian,1
+741996,Male,0,79.0,76+,Caucasian,1
+2814579,Male,0,83.0,76+,Caucasian,0
+922231,Female,1,30.0,18-40,Caucasian,0
+1823356,Male,0,36.0,18-40,Caucasian,0
+709257,Female,1,70.0,66-75,Caucasian,1
+578187,Female,1,41.0,41-55,Caucasian,0
+3183245,Female,1,40.0,18-40,African American,1
+1585807,Male,0,86.0,76+,Caucasian,1
+373392,Male,0,39.0,18-40,Caucasian,0
+2994833,Male,0,72.0,66-75,Caucasian,1
+3158680,Male,0,59.0,56-65,Caucasian,1
+1741470,Male,0,67.0,66-75,Other/Unknown,1
+389791,Female,1,48.0,41-55,Caucasian,0
+1856168,Male,0,55.0,41-55,African American,0
+2208455,Female,1,62.0,56-65,Caucasian,1
+1061585,Female,1,51.0,41-55,Asian,0
+1823442,Male,0,85.0,76+,Caucasian,1
+2192084,Male,0,70.0,66-75,African American,0
+2601684,Male,0,67.0,66-75,Caucasian,1
+3019476,Male,0,78.0,76+,Caucasian,1
+2192095,Male,0,69.0,66-75,Caucasian,1
+3027681,Female,1,67.0,66-75,Caucasian,1
+1118948,Female,1,77.0,76+,Caucasian,0
+1118949,Female,1,77.0,76+,Caucasian,0
+1184492,Female,1,66.0,66-75,Caucasian,0
+2740973,Male,0,19.0,18-40,Caucasian,0
+1733359,Male,0,54.0,41-55,Caucasian,1
+1733365,Male,0,79.0,76+,Caucasian,0
+1733366,Male,0,79.0,76+,Caucasian,0
+1290999,Female,1,31.0,18-40,Caucasian,0
+2249486,Male,0,71.0,66-75,,1
+2568975,Female,1,68.0,66-75,Caucasian,0
+3150608,Male,0,64.0,56-65,Caucasian,1
+168726,Female,1,68.0,66-75,Caucasian,1
+3142431,Male,0,47.0,41-55,Caucasian,1
+1569571,Female,1,73.0,66-75,Caucasian,1
+291628,Female,1,87.0,76+,Caucasian,0
+2773804,Male,0,23.0,18-40,Caucasian,0
+1807156,Male,0,85.0,76+,Caucasian,1
+1807157,Male,0,85.0,76+,Caucasian,1
+3142457,Male,0,30.0,18-40,Caucasian,1
+717630,Male,0,60.0,56-65,Caucasian,0
+2618178,Male,0,35.0,18-40,Caucasian,1
+2839364,Male,0,31.0,18-40,Caucasian,1
+2093906,Male,0,67.0,66-75,Caucasian,1
+562011,Male,0,57.0,56-65,Caucasian,1
+250719,Male,0,60.0,56-65,Caucasian,0
+1790816,Male,0,77.0,76+,Caucasian,0
+250724,Female,1,50.0,41-55,Caucasian,0
+2831222,Male,0,85.0,76+,Hispanic,1
+2634628,Female,1,89.0,76+,Caucasian,0
+299914,Male,0,74.0,66-75,Caucasian,0
+930706,Female,1,90.0,76+,Caucasian,0
+586648,Male,0,76.0,76+,Caucasian,0
+1536927,Female,1,21.0,18-40,African American,0
+635827,Male,0,57.0,56-65,Caucasian,1
+267196,Male,0,55.0,41-55,Caucasian,1
+2716616,Male,0,84.0,76+,Caucasian,0
+1323983,Male,0,53.0,41-55,African American,0
+1733584,Male,0,60.0,56-65,Caucasian,0
+2847703,Male,0,74.0,66-75,Caucasian,0
+3142620,Male,0,22.0,18-40,Caucasian,1
+2970589,Female,1,57.0,56-65,Caucasian,1
+2552806,Female,1,54.0,41-55,Caucasian,0
+1823727,Male,0,61.0,56-65,African American,1
+1455088,Female,1,60.0,56-65,Caucasian,0
+2749424,Female,1,36.0,18-40,Caucasian,0
+1610742,Female,1,53.0,41-55,Caucasian,1
+1061893,Female,1,69.0,66-75,African American,0
+529415,Female,1,24.0,18-40,Caucasian,1
+1659928,Male,0,49.0,41-55,Caucasian,1
+2692124,Male,0,75.0,66-75,Caucasian,1
+3347501,Male,0,73.0,66-75,Caucasian,1
+1651765,Male,0,75.0,66-75,Caucasian,1
+447542,Male,0,80.0,76+,Hispanic,1
+447543,Male,0,80.0,76+,Hispanic,1
+2798666,Male,0,90.0,76+,Caucasian,1
+2757707,Male,0,81.0,76+,Caucasian,1
+2692183,Male,0,48.0,41-55,Caucasian,0
+2323544,Female,1,72.0,66-75,Caucasian,0
+2372698,Female,1,89.0,76+,Caucasian,1
+308316,Male,0,67.0,66-75,Caucasian,1
+1176674,Male,0,55.0,41-55,Caucasian,1
+1176675,Male,0,55.0,41-55,Caucasian,1
+3208300,Male,0,76.0,76+,Caucasian,0
+300142,Male,0,69.0,66-75,Caucasian,0
+2585711,Male,0,57.0,56-65,Caucasian,0
+603253,Male,0,59.0,56-65,Caucasian,0
+603254,Male,0,59.0,56-65,Caucasian,1
+603255,Male,0,59.0,56-65,Caucasian,1
+3150970,Female,1,24.0,18-40,Caucasian,1
+1578108,Male,0,72.0,66-75,Caucasian,1
+1979528,Male,0,53.0,41-55,Caucasian,0
+349322,Male,0,70.0,66-75,Caucasian,0
+3142795,Male,0,73.0,66-75,Caucasian,1
+1725601,Male,0,75.0,66-75,Caucasian,1
+2684065,Male,0,86.0,76+,Caucasian,1
+2913443,Male,0,67.0,66-75,Caucasian,0
+2618534,Male,0,22.0,18-40,Caucasian,1
+865449,Female,1,78.0,76+,Caucasian,1
+1307826,Female,1,90.0,76+,Asian,1
+2716852,Male,0,80.0,76+,Caucasian,0
+808117,Female,1,74.0,66-75,Caucasian,1
+808118,Female,1,74.0,66-75,Caucasian,1
+1143992,Female,1,80.0,76+,Caucasian,0
+2069695,Male,0,76.0,76+,Caucasian,1
+1823939,Male,0,53.0,41-55,Caucasian,1
+242895,Male,0,80.0,76+,Caucasian,1
+1447123,Female,1,66.0,66-75,African American,0
+939222,Female,1,65.0,56-65,Caucasian,1
+2675931,Male,0,65.0,56-65,Caucasian,1
+251111,Female,1,83.0,76+,Caucasian,1
+791784,Male,0,42.0,41-55,Caucasian,1
+521456,Male,0,82.0,76+,Hispanic,1
+2757872,Male,0,67.0,66-75,Other/Unknown,0
+2143474,Male,0,71.0,66-75,African American,1
+1201396,Female,1,77.0,76+,Caucasian,0
+3069211,Female,1,56.0,56-65,Caucasian,1
+849188,Male,0,76.0,76+,Caucasian,1
+3142950,Female,1,63.0,56-65,Caucasian,1
+472359,Female,1,63.0,56-65,African American,1
+349481,Male,0,40.0,18-40,Caucasian,1
+1856821,Female,1,77.0,76+,Other/Unknown,1
+1070390,Female,1,74.0,66-75,African American,1
+292154,Female,1,81.0,76+,,1
+2823485,Male,0,37.0,18-40,Caucasian,1
+2823486,Male,0,37.0,18-40,Caucasian,1
+3077438,Female,1,89.0,76+,Caucasian,1
+898372,Male,0,79.0,76+,Caucasian,1
+341322,Female,1,73.0,66-75,Caucasian,1
+1652064,Male,0,87.0,76+,Caucasian,0
+300385,Male,0,26.0,18-40,Native American,1
+963941,Female,1,90.0,76+,Caucasian,1
+2708837,Male,0,75.0,66-75,Caucasian,1
+972135,Female,1,90.0,76+,Caucasian,1
+3134824,Male,0,75.0,66-75,African American,1
+914801,Female,1,50.0,41-55,Other/Unknown,0
+152954,Female,1,41.0,41-55,Caucasian,1
+1553789,Male,0,51.0,41-55,Caucasian,1
+2864521,Male,0,22.0,18-40,Caucasian,0
+1095052,Female,1,78.0,76+,Caucasian,0
+1095053,Female,1,78.0,76+,Caucasian,0
+1619343,Male,0,51.0,41-55,Caucasian,1
+2733462,Male,0,22.0,18-40,Other/Unknown,0
+243097,Male,0,49.0,41-55,Caucasian,0
+2856345,Male,0,28.0,18-40,Caucasian,1
+2635167,Male,0,82.0,76+,African American,0
+2635168,Male,0,82.0,76+,African American,0
+865698,Male,0,75.0,66-75,Caucasian,1
+1570210,Male,0,89.0,76+,Caucasian,1
+2553254,Male,0,35.0,18-40,Caucasian,1
+234934,Female,1,59.0,56-65,Caucasian,1
+2512314,Female,1,65.0,56-65,Caucasian,1
+2594234,Female,1,61.0,56-65,,1
+234941,Female,1,43.0,41-55,African American,1
+2774467,Male,0,46.0,41-55,Caucasian,0
+3003844,Male,0,70.0,66-75,Caucasian,0
+185821,Male,0,55.0,41-55,Caucasian,0
+2119136,Male,0,54.0,41-55,Caucasian,1
+2684386,Male,0,70.0,66-75,Hispanic,0
+701925,Female,1,78.0,76+,Caucasian,0
+2733542,Male,0,71.0,66-75,Caucasian,0
+3159526,Male,0,58.0,56-65,Caucasian,1
+2627050,Male,0,79.0,76+,Caucasian,0
+1791479,Female,1,87.0,76+,Caucasian,1
+3134971,Male,0,70.0,66-75,African American,0
+1111554,Male,0,78.0,76+,Caucasian,1
+2078216,Male,0,61.0,56-65,,1
+1816075,Male,0,51.0,41-55,African American,1
+2758157,Male,0,70.0,66-75,Caucasian,0
+2692627,Male,0,35.0,18-40,Caucasian,1
+3233306,Male,0,77.0,76+,Caucasian,1
+2602528,Male,0,80.0,76+,Caucasian,1
+235042,Female,1,69.0,66-75,Caucasian,0
+235043,Female,1,69.0,66-75,Caucasian,1
+3216931,Male,0,77.0,76+,Caucasian,1
+1193511,Male,0,56.0,56-65,Caucasian,1
+2774569,Male,0,70.0,66-75,Caucasian,1
+169525,Female,1,59.0,56-65,Caucasian,1
+202294,Female,1,62.0,56-65,Caucasian,1
+2897465,Male,0,40.0,18-40,Hispanic,0
+3143234,Female,1,58.0,56-65,Caucasian,0
+2848323,Male,0,68.0,66-75,Caucasian,0
+1062496,Female,1,60.0,56-65,African American,0
+2512481,Female,1,18.0,18-40,Caucasian,1
+2717280,Male,0,70.0,66-75,Caucasian,1
+3241571,Male,0,84.0,76+,Caucasian,0
+538214,Male,0,82.0,76+,Caucasian,0
+284265,Male,0,66.0,66-75,Caucasian,0
+1226346,Female,1,71.0,66-75,Caucasian,1
+2569838,Male,0,80.0,76+,Caucasian,0
+2225781,Male,0,76.0,76+,,0
+218742,Female,1,69.0,66-75,Caucasian,1
+1226362,Female,1,76.0,76+,Caucasian,1
+1554049,Female,1,69.0,66-75,Caucasian,0
+2258562,Male,0,43.0,41-55,Caucasian,1
+1111686,Male,0,78.0,76+,Caucasian,1
+1218183,Female,1,37.0,18-40,Caucasian,0
+431760,Female,1,56.0,56-65,Hispanic,0
+3085970,Male,0,62.0,56-65,Caucasian,1
+1750680,Female,1,87.0,76+,Caucasian,1
+1750681,Female,1,87.0,76+,Caucasian,0
+1250975,Male,0,71.0,66-75,African American,1
+587426,Female,1,83.0,76+,Caucasian,0
+1119918,Female,1,77.0,76+,Caucasian,1
+3143360,Male,0,61.0,56-65,Caucasian,1
+3110594,Male,0,90.0,76+,Caucasian,0
+1291973,Male,0,72.0,66-75,African American,1
+2627270,Male,0,71.0,66-75,Caucasian,0
+1275596,Female,1,73.0,66-75,Asian,1
+210641,Female,1,60.0,56-65,Caucasian,0
+1054428,Male,0,27.0,18-40,African American,1
+186085,Male,0,58.0,56-65,Caucasian,1
+1832677,Male,0,52.0,41-55,Caucasian,0
+2832104,Female,1,65.0,56-65,Caucasian,0
+472811,Male,0,64.0,56-65,Hispanic,1
+2823926,Male,0,68.0,66-75,Caucasian,0
+2774779,Male,0,83.0,76+,Other/Unknown,0
+2725629,Male,0,83.0,76+,Caucasian,0
+1758977,Female,1,69.0,66-75,Caucasian,0
+1783561,Male,0,48.0,41-55,Caucasian,1
+1660684,Male,0,90.0,76+,Caucasian,0
+3159826,Male,0,66.0,66-75,Caucasian,0
+2742035,Male,0,70.0,66-75,Hispanic,0
+341780,Male,0,49.0,41-55,Caucasian,1
+341781,Male,0,49.0,41-55,Caucasian,1
+341782,Male,0,49.0,41-55,Caucasian,1
+2602775,Female,1,37.0,18-40,Caucasian,1
+1267484,Female,1,65.0,56-65,Caucasian,1
+1070882,Female,1,82.0,76+,Caucasian,0
+1849124,Male,0,75.0,66-75,African American,1
+2635556,Male,0,84.0,76+,Caucasian,1
+2635557,Male,0,84.0,76+,Caucasian,0
+694055,Male,0,79.0,76+,Caucasian,0
+2750255,Male,0,53.0,41-55,Caucasian,0
+2594608,Female,1,60.0,56-65,Caucasian,0
+2914101,Male,0,83.0,76+,Asian,0
+1693494,Male,0,62.0,56-65,Caucasian,0
+3151670,Female,1,43.0,41-55,Other/Unknown,1
+3012414,Female,1,86.0,76+,Caucasian,0
+931649,Male,0,74.0,66-75,Caucasian,0
+866114,Female,1,82.0,76+,Caucasian,1
+1087299,Female,1,77.0,76+,Caucasian,1
+1161025,Male,0,56.0,56-65,,0
+1161026,Male,0,56.0,56-65,,0
+3348292,Female,1,87.0,76+,Caucasian,1
+3348293,Female,1,87.0,76+,Caucasian,1
+2586449,Female,1,75.0,66-75,Caucasian,0
+1144659,Female,1,77.0,76+,Caucasian,0
+3233620,Male,0,77.0,76+,Caucasian,1
+964437,Female,1,57.0,56-65,Caucasian,0
+2488182,Female,1,79.0,76+,Caucasian,1
+3127160,Male,0,87.0,76+,Caucasian,1
+333689,Male,0,82.0,76+,Caucasian,0
+1161082,Female,1,63.0,56-65,Caucasian,0
+2709370,Male,0,68.0,66-75,Caucasian,0
+1496959,Female,1,57.0,56-65,Caucasian,0
+472969,Male,0,44.0,41-55,Hispanic,1
+1824650,Male,0,56.0,56-65,Caucasian,0
+2873230,Male,0,87.0,76+,Caucasian,1
+1259416,Male,0,79.0,76+,Hispanic,0
+1709991,Male,0,66.0,66-75,Caucasian,0
+858036,Male,0,69.0,66-75,Caucasian,1
+3086265,Female,1,83.0,76+,Caucasian,1
+3348409,Male,0,71.0,66-75,African American,1
+931776,Female,1,77.0,76+,Caucasian,0
+2340803,Female,1,68.0,66-75,Caucasian,1
+2643910,Male,0,86.0,76+,Caucasian,1
+3053511,Female,1,25.0,18-40,Caucasian,1
+202707,Female,1,78.0,76+,Caucasian,1
+1636307,Male,0,50.0,41-55,African American,0
+2791385,Male,0,88.0,76+,Native American,0
+1685483,Male,0,60.0,56-65,Caucasian,1
+374770,Male,0,26.0,18-40,Caucasian,0
+1177589,Male,0,74.0,66-75,Caucasian,0
+169974,Male,0,56.0,56-65,Asian,1
+1161207,Male,0,78.0,76+,Caucasian,0
+2627574,Female,1,90.0,76+,Caucasian,1
+2684922,Male,0,39.0,18-40,Hispanic,0
+3135484,Female,1,64.0,56-65,Caucasian,1
+1259537,Female,1,68.0,66-75,Caucasian,1
+1587217,Female,1,73.0,66-75,Caucasian,1
+3225620,Male,0,70.0,66-75,Caucasian,1
+1341462,Male,0,38.0,18-40,Caucasian,1
+3135511,Male,0,60.0,56-65,Caucasian,1
+186393,Female,1,90.0,76+,Caucasian,1
+2611237,Male,0,75.0,66-75,Caucasian,1
+350259,Male,0,88.0,76+,Caucasian,1
+350263,Male,0,58.0,56-65,Caucasian,1
+1587268,Female,1,90.0,76+,Caucasian,0
+1497157,Female,1,29.0,18-40,Caucasian,0
+972877,Female,1,60.0,56-65,Caucasian,1
+276562,Male,0,66.0,66-75,Caucasian,1
+2832466,Male,0,67.0,66-75,Caucasian,1
+3119186,Female,1,77.0,76+,Caucasian,1
+1439835,Male,0,54.0,41-55,Other/Unknown,1
+3225692,Male,0,86.0,76+,Caucasian,1
+399455,Female,1,27.0,18-40,Caucasian,0
+1087596,Female,1,76.0,76+,Caucasian,0
+1087597,Female,1,76.0,76+,Caucasian,1
+2873463,Male,0,69.0,66-75,Caucasian,1
+1071224,Female,1,63.0,56-65,African American,0
+2873466,Male,0,73.0,66-75,Caucasian,1
+3135611,Male,0,69.0,66-75,Caucasian,0
+301185,Female,1,87.0,76+,,1
+1718412,Male,0,63.0,56-65,Caucasian,1
+2349210,Male,0,53.0,41-55,Hispanic,1
+3160233,Male,0,55.0,41-55,Caucasian,1
+2848941,Male,0,90.0,76+,Caucasian,1
+964782,Female,1,82.0,76+,Caucasian,0
+1644719,Male,0,59.0,56-65,Caucasian,1
+3242157,Male,0,62.0,56-65,Caucasian,0
+1751224,Male,0,83.0,76+,Caucasian,1
+211144,Female,1,67.0,66-75,Caucasian,1
+2406601,Female,1,50.0,41-55,Caucasian,1
+3233997,Male,0,49.0,41-55,Caucasian,1
+1571036,Female,1,90.0,76+,Caucasian,1
+1685731,Male,0,55.0,41-55,Caucasian,0
+2742509,Male,0,55.0,41-55,Caucasian,1
+1014000,Male,0,26.0,18-40,African American,0
+2193649,Male,0,83.0,76+,Caucasian,1
+2611440,Male,0,74.0,66-75,Caucasian,0
+2676990,Male,0,75.0,66-75,Caucasian,1
+2603291,Male,0,79.0,76+,Caucasian,0
+1571101,Male,0,51.0,41-55,Caucasian,1
+243999,Female,1,70.0,66-75,Caucasian,1
+325924,Male,0,54.0,41-55,Caucasian,1
+2734372,Male,0,72.0,66-75,Caucasian,0
+1702184,Male,0,48.0,41-55,Caucasian,0
+1653043,Male,0,54.0,41-55,Caucasian,0
+3021108,Male,0,55.0,41-55,Caucasian,0
+2332985,Female,1,79.0,76+,Caucasian,1
+3242308,Male,0,73.0,66-75,Caucasian,0
+1775944,Female,1,60.0,56-65,Caucasian,1
+2480458,Female,1,64.0,56-65,Caucasian,1
+276815,Male,0,80.0,76+,Caucasian,1
+514387,Female,1,81.0,76+,Caucasian,0
+350551,Female,1,65.0,56-65,Caucasian,0
+1071450,Female,1,69.0,66-75,African American,1
+203101,Female,1,50.0,41-55,African American,1
+1096032,Female,1,78.0,76+,Caucasian,0
+399713,Female,1,75.0,66-75,Caucasian,1
+416103,Male,0,71.0,66-75,Caucasian,0
+1292649,Female,1,58.0,56-65,Caucasian,0
+2906477,Male,0,54.0,41-55,Other/Unknown,1
+2906478,Male,0,54.0,41-55,Other/Unknown,0
+153972,Male,0,63.0,56-65,Caucasian,0
+260468,Female,1,87.0,76+,Caucasian,1
+383358,Female,1,84.0,76+,Caucasian,1
+3193216,Female,1,66.0,66-75,African American,0
+1767810,Male,0,79.0,76+,Caucasian,1
+3160468,Male,0,40.0,18-40,Caucasian,0
+1341845,Male,0,89.0,76+,Hispanic,1
+2316703,Female,1,88.0,76+,Caucasian,0
+1546668,Male,0,73.0,66-75,Asian,0
+1096127,Female,1,77.0,76+,Caucasian,0
+2619844,Male,0,74.0,66-75,Caucasian,0
+2103754,Male,0,33.0,18-40,Caucasian,1
+1743307,Male,0,90.0,76+,Caucasian,1
+3111371,Male,0,39.0,18-40,Other/Unknown,0
+3086799,Male,0,35.0,18-40,Caucasian,0
+3144143,Female,1,34.0,18-40,Caucasian,0
+965083,Female,1,85.0,76+,Caucasian,1
+2308573,Female,1,50.0,41-55,Caucasian,1
+3070432,Male,0,54.0,41-55,Caucasian,0
+1071594,Female,1,65.0,56-65,Caucasian,1
+1063405,Male,0,50.0,41-55,African American,1
+2595322,Female,1,29.0,18-40,Other/Unknown,1
+3078650,Female,1,74.0,66-75,Caucasian,1
+2595334,Male,0,80.0,76+,African American,1
+195105,Male,0,17.0,18-40,Caucasian,0
+850469,Male,0,79.0,76+,Other/Unknown,0
+3021362,Male,0,65.0,56-65,Caucasian,0
+1735220,Female,1,75.0,66-75,Caucasian,1
+1555005,Female,1,86.0,76+,Caucasian,1
+924223,Male,0,76.0,76+,Caucasian,1
+2832961,Male,0,51.0,41-55,Caucasian,1
+662091,Female,1,76.0,76+,Caucasian,0
+2898513,Male,0,46.0,41-55,Caucasian,0
+1079891,Male,0,78.0,76+,Caucasian,1
+1833568,Male,0,59.0,56-65,Caucasian,1
+1817190,Male,0,67.0,66-75,Caucasian,1
+1129073,Female,1,78.0,76+,Caucasian,1
+2849399,Male,0,50.0,41-55,Other/Unknown,1
+3144334,Male,0,74.0,66-75,African American,0
+1563281,Female,1,58.0,56-65,Caucasian,1
+2038433,Female,1,78.0,76+,Caucasian,0
+899746,Male,0,69.0,66-75,Caucasian,0
+899747,Male,0,69.0,66-75,Caucasian,1
+326308,Female,1,75.0,66-75,Caucasian,1
+2038434,Female,1,78.0,76+,Caucasian,1
+1768103,Male,0,76.0,76+,Caucasian,1
+1325741,Male,0,79.0,76+,Other/Unknown,0
+1325742,Male,0,79.0,76+,Other/Unknown,0
+2251446,Male,0,53.0,41-55,Caucasian,1
+2644671,Male,0,71.0,66-75,Caucasian,0
+2251457,Male,0,40.0,18-40,Native American,1
+1809093,Male,0,69.0,66-75,African American,1
+162502,Male,0,83.0,76+,Caucasian,1
+3037894,Female,1,70.0,66-75,Caucasian,1
+3103433,Female,1,73.0,66-75,Caucasian,1
+3103434,Female,1,73.0,66-75,Caucasian,1
+1571533,Male,0,64.0,56-65,Caucasian,1
+1088206,Male,0,76.0,76+,Caucasian,1
+301780,Male,0,76.0,76+,,1
+547540,Male,0,67.0,66-75,Caucasian,1
+3152607,Male,0,90.0,76+,Caucasian,1
+1104609,Female,1,74.0,66-75,Caucasian,0
+2407144,Female,1,68.0,66-75,Caucasian,1
+236265,Male,0,52.0,41-55,Asian,0
+1063659,Female,1,70.0,66-75,African American,1
+1620730,Male,0,38.0,18-40,Caucasian,1
+260860,Female,1,52.0,41-55,Native American,1
+2849534,Male,0,23.0,18-40,Caucasian,1
+2726655,Male,0,33.0,18-40,Hispanic,1
+842498,Female,1,79.0,76+,Caucasian,0
+211715,Female,1,53.0,41-55,Caucasian,1
+2669317,Male,0,66.0,66-75,Caucasian,1
+3177225,Female,1,60.0,56-65,African American,1
+1121034,Female,1,78.0,76+,Caucasian,0
+1137420,Male,0,34.0,18-40,Caucasian,0
+187150,Female,1,46.0,41-55,Caucasian,1
+2718495,Male,0,44.0,41-55,Caucasian,0
+3152675,Female,1,63.0,56-65,Caucasian,1
+973612,Female,1,48.0,41-55,Caucasian,1
+1620780,Female,1,57.0,56-65,Caucasian,0
+2751276,Female,1,55.0,41-55,Asian,1
+1448756,Male,0,50.0,41-55,African American,1
+777016,Female,1,41.0,41-55,Caucasian,0
+1063742,Male,0,53.0,41-55,African American,1
+2743112,Male,0,28.0,18-40,Caucasian,0
+1145673,Female,1,90.0,76+,Caucasian,0
+1735497,Male,0,74.0,66-75,Other/Unknown,1
+219981,Female,1,58.0,56-65,Caucasian,1
+219983,Female,1,58.0,56-65,Caucasian,1
+1661775,Female,1,75.0,66-75,Caucasian,1
+179028,Male,0,87.0,76+,Caucasian,1
+3185495,Male,0,58.0,56-65,African American,0
+260961,Male,0,71.0,66-75,Caucasian,0
+2095984,Male,0,75.0,66-75,African American,1
+3341168,Male,0,61.0,56-65,African American,1
+1555314,Female,1,37.0,18-40,Caucasian,0
+2759559,Male,0,82.0,76+,Caucasian,1
+2325386,Female,1,60.0,56-65,Caucasian,1
+3152779,Male,0,69.0,66-75,Caucasian,0
+1694608,Female,1,72.0,66-75,Caucasian,1
+859033,Female,1,67.0,66-75,Caucasian,1
+2374553,Female,1,61.0,56-65,Caucasian,1
+2792350,Male,0,69.0,66-75,Hispanic,0
+785320,Male,0,42.0,41-55,Caucasian,1
+916394,Female,1,66.0,66-75,Caucasian,0
+916395,Female,1,66.0,66-75,Caucasian,0
+1129386,Female,1,77.0,76+,Caucasian,1
+375725,Female,1,18.0,18-40,Caucasian,0
+2399157,Female,1,62.0,56-65,Caucasian,1
+965562,Male,0,83.0,76+,Caucasian,1
+2595771,Female,1,58.0,56-65,Caucasian,1
+408514,Male,0,49.0,41-55,Caucasian,1
+2743241,Female,1,66.0,66-75,Caucasian,1
+3136458,Female,1,72.0,66-75,Caucasian,1
+3136459,Female,1,72.0,66-75,Caucasian,1
+3333069,Male,0,73.0,66-75,Caucasian,0
+490454,Male,0,89.0,76+,Hispanic,1
+1358809,Male,0,23.0,18-40,Caucasian,1
+2284508,Male,0,73.0,66-75,,1
+818155,Male,0,66.0,66-75,Caucasian,1
+2841584,Male,0,83.0,76+,Caucasian,0
+564216,Male,0,54.0,41-55,Caucasian,1
+1252348,Female,1,71.0,66-75,Caucasian,1
+1063956,Female,1,72.0,66-75,Caucasian,1
+162841,Female,1,84.0,76+,Caucasian,0
+1817625,Male,0,68.0,66-75,Caucasian,0
+384028,Female,1,69.0,66-75,Caucasian,1
+3144745,Male,0,56.0,56-65,African American,1
+1072171,Female,1,61.0,56-65,Caucasian,1
+1072172,Female,1,61.0,56-65,Caucasian,1
+2595884,Male,0,90.0,76+,Caucasian,1
+375854,Male,0,42.0,41-55,Caucasian,0
+2677807,Male,0,76.0,76+,Caucasian,0
+2767923,Female,1,36.0,18-40,Caucasian,0
+343093,Male,0,73.0,66-75,Caucasian,0
+1113145,Female,1,79.0,76+,Caucasian,1
+1858620,Male,0,65.0,56-65,Caucasian,1
+179269,Female,1,82.0,76+,Caucasian,1
+1473617,Male,0,77.0,76+,Caucasian,0
+1645662,Male,0,52.0,41-55,African American,1
+1612901,Female,1,58.0,56-65,Caucasian,1
+826483,Male,0,68.0,66-75,Caucasian,1
+1629316,Male,0,85.0,76+,Caucasian,1
+572556,Male,0,34.0,18-40,Caucasian,0
+572557,Male,0,34.0,18-40,Caucasian,1
+3046540,Female,1,69.0,66-75,Caucasian,1
+294032,Male,0,61.0,56-65,Caucasian,1
+302226,Female,1,55.0,41-55,Caucasian,1
+2784403,Female,1,65.0,56-65,Hispanic,1
+2784404,Female,1,65.0,56-65,Hispanic,0
+2858139,Male,0,75.0,66-75,Caucasian,1
+1514653,Female,1,76.0,76+,Caucasian,1
+498848,Male,0,58.0,56-65,Hispanic,1
+498849,Male,0,58.0,56-65,Hispanic,1
+2571427,Male,0,60.0,56-65,Caucasian,1
+1457319,Female,1,73.0,66-75,Caucasian,1
+1113267,Male,0,79.0,76+,Caucasian,0
+2555067,Female,1,56.0,56-65,African American,1
+752830,Female,1,54.0,41-55,African American,0
+1768638,Female,1,68.0,66-75,African American,0
+2694334,Male,0,55.0,41-55,Caucasian,0
+3243205,Female,1,79.0,76+,African American,1
+965856,Female,1,84.0,76+,African American,1
+1350881,Male,0,21.0,18-40,Caucasian,1
+752867,Female,1,68.0,66-75,Caucasian,0
+3136745,Male,0,76.0,76+,Caucasian,1
+1588473,Male,0,66.0,66-75,Caucasian,0
+2628859,Male,0,84.0,76+,Caucasian,1
+564484,Male,0,42.0,41-55,Caucasian,1
+564486,Male,0,42.0,41-55,Caucasian,1
+3153171,Male,0,84.0,76+,Caucasian,1
+2555162,Female,1,47.0,41-55,Caucasian,0
+351524,Male,0,39.0,18-40,Caucasian,0
+351525,Male,0,39.0,18-40,Caucasian,0
+2841895,Male,0,60.0,56-65,Caucasian,1
+367912,Female,1,58.0,56-65,African American,1
+3112232,Female,1,21.0,18-40,Caucasian,0
+826668,Male,0,74.0,66-75,Caucasian,0
+826669,Male,0,74.0,66-75,Caucasian,0
+1441069,Male,0,78.0,76+,Asian,0
+1785133,Male,0,67.0,66-75,Caucasian,0
+2645295,Male,0,53.0,41-55,Caucasian,1
+1056051,Female,1,74.0,66-75,Caucasian,1
+2694451,Male,0,42.0,41-55,Caucasian,0
+490809,Male,0,71.0,66-75,Hispanic,0
+2694459,Male,0,46.0,41-55,Asian,1
+163137,Female,1,47.0,41-55,Caucasian,0
+3112268,Female,1,45.0,41-55,Caucasian,1
+1064283,Female,1,64.0,56-65,Caucasian,0
+2432351,Female,1,80.0,76+,Caucasian,1
+2432352,Female,1,80.0,76+,Caucasian,1
+2334053,Female,1,64.0,56-65,Caucasian,1
+1318254,Male,0,63.0,56-65,Caucasian,1
+3079543,Female,1,72.0,66-75,Caucasian,1
+1260940,Male,0,77.0,76+,Caucasian,1
+2604431,Female,1,83.0,76+,Caucasian,1
+261520,Male,0,78.0,76+,Caucasian,1
+1449360,Female,1,24.0,18-40,Caucasian,0
+933278,Male,0,44.0,41-55,Caucasian,0
+2760099,Male,0,56.0,56-65,Caucasian,0
+1293742,Female,1,59.0,56-65,Caucasian,0
+1695183,Male,0,63.0,56-65,African American,1
+2727377,Male,0,87.0,76+,Caucasian,0
+409048,Female,1,49.0,41-55,Caucasian,1
+384485,Female,1,82.0,76+,Caucasian,0
+384486,Female,1,82.0,76+,Caucasian,0
+417265,Female,1,42.0,41-55,,0
+1744369,Male,0,62.0,56-65,Caucasian,1
+3153393,Female,1,53.0,41-55,Caucasian,1
+1572351,Female,1,90.0,76+,Caucasian,1
+2358786,Female,1,76.0,76+,Caucasian,1
+1547780,Male,0,30.0,18-40,Caucasian,0
+2825733,Male,0,64.0,56-65,Caucasian,0
+2825734,Male,0,64.0,56-65,Caucasian,0
+3186183,Female,1,82.0,76+,African American,0
+2833930,Male,0,48.0,41-55,Caucasian,1
+2440723,Female,1,67.0,66-75,Caucasian,0
+2571798,Female,1,88.0,76+,Caucasian,0
+1252888,Female,1,68.0,66-75,Caucasian,0
+466465,Female,1,70.0,66-75,African American,0
+3063333,Female,1,30.0,18-40,Caucasian,0
+1154605,Female,1,76.0,76+,Caucasian,0
+1154606,Female,1,76.0,76+,Caucasian,0
+2735662,Female,1,83.0,76+,Caucasian,0
+3038770,Female,1,77.0,76+,Caucasian,0
+3046967,Female,1,69.0,66-75,Caucasian,1
+2801211,Female,1,74.0,66-75,Caucasian,0
+671293,Male,0,74.0,66-75,Other/Unknown,0
+2645565,Male,0,76.0,76+,Caucasian,0
+1605185,Male,0,47.0,41-55,Caucasian,0
+2989641,Female,1,57.0,56-65,Caucasian,1
+1785418,Male,0,56.0,56-65,African American,1
+302668,Male,0,80.0,76+,Caucasian,1
+1588817,Female,1,64.0,56-65,Caucasian,0
+1261141,Female,1,67.0,66-75,Caucasian,1
+2948693,Female,1,74.0,66-75,Caucasian,1
+2588265,Male,0,66.0,66-75,Caucasian,0
+2670190,Female,1,84.0,76+,Caucasian,1
+2670191,Female,1,84.0,76+,Caucasian,1
+638579,Male,0,57.0,56-65,Caucasian,0
+1613434,Male,0,56.0,56-65,Caucasian,1
+499328,Male,0,73.0,66-75,Caucasian,0
+2940544,Female,1,83.0,76+,Caucasian,1
+1728137,Male,0,58.0,56-65,Other/Unknown,1
+3079819,Female,1,51.0,41-55,Caucasian,0
+1162902,Male,0,89.0,76+,Caucasian,0
+1162903,Male,0,89.0,76+,Caucasian,1
+1728151,Male,0,50.0,41-55,Caucasian,1
+1326749,Male,0,90.0,76+,Caucasian,1
+1588896,Male,0,78.0,76+,Caucasian,1
+3145378,Male,0,90.0,76+,Caucasian,1
+949938,Male,0,79.0,76+,Caucasian,0
+2768566,Male,0,31.0,18-40,Hispanic,0
+2973367,Male,0,69.0,66-75,Other/Unknown,0
+827084,Female,1,78.0,76+,Caucasian,0
+827085,Female,1,78.0,76+,Caucasian,1
+2866893,Male,0,46.0,41-55,Hispanic,0
+2293457,Male,0,27.0,18-40,Caucasian,1
+2686684,Male,0,59.0,56-65,Caucasian,0
+2686685,Male,0,59.0,56-65,Caucasian,1
+2686686,Male,0,59.0,56-65,Caucasian,0
+2637542,Male,0,84.0,76+,Caucasian,1
+876268,Male,0,78.0,76+,Caucasian,1
+1851120,Female,1,81.0,76+,Caucasian,1
+1072883,Female,1,68.0,66-75,Caucasian,0
+417524,Female,1,56.0,56-65,African American,1
+2416376,Male,0,71.0,66-75,Caucasian,1
+532222,Male,0,88.0,76+,Hispanic,1
+532223,Male,0,88.0,76+,Hispanic,1
+3178242,Male,0,24.0,18-40,Caucasian,1
+311043,Female,1,63.0,56-65,African American,0
+2883334,Male,0,77.0,76+,Caucasian,0
+2834193,Male,0,43.0,41-55,Other/Unknown,0
+1105687,Female,1,75.0,66-75,Caucasian,0
+2309912,Female,1,57.0,56-65,Caucasian,1
+3104543,Male,0,69.0,66-75,Caucasian,1
+417577,Female,1,53.0,41-55,Caucasian,1
+417578,Female,1,53.0,41-55,Caucasian,1
+2744115,Male,0,69.0,66-75,Caucasian,1
+2694977,Male,0,33.0,18-40,Hispanic,0
+1441610,Female,1,87.0,76+,Caucasian,0
+221004,Female,1,68.0,66-75,Caucasian,1
+221005,Female,1,68.0,66-75,Caucasian,1
+2637669,Female,1,55.0,41-55,Other/Unknown,0
+3194733,Male,0,58.0,56-65,African American,0
+229236,Male,0,82.0,76+,Caucasian,1
+1089400,Male,0,78.0,76+,Caucasian,1
+1810300,Male,0,66.0,66-75,Caucasian,0
+483209,Male,0,72.0,66-75,Hispanic,0
+688013,Male,0,57.0,56-65,Caucasian,1
+425870,Male,0,76.0,76+,Hispanic,0
+876429,Male,0,80.0,76+,Caucasian,1
+876430,Male,0,80.0,76+,Caucasian,1
+2596753,Female,1,18.0,18-40,Caucasian,0
+2793359,Male,0,75.0,66-75,Caucasian,1
+2015123,Male,0,37.0,18-40,Caucasian,1
+2621338,Female,1,58.0,56-65,Caucasian,1
+2219934,Male,0,81.0,76+,,1
+1105833,Female,1,77.0,76+,Caucasian,1
+3096492,Male,0,85.0,76+,Caucasian,1
+3235765,Female,1,69.0,66-75,Caucasian,1
+2154422,Male,0,66.0,66-75,,0
+1580986,Female,1,63.0,56-65,Caucasian,0
+2473922,Female,1,73.0,66-75,Caucasian,0
+1540035,Female,1,26.0,18-40,African American,0
+1073098,Female,1,80.0,76+,African American,1
+1744853,Male,0,67.0,66-75,Caucasian,0
+3153894,Male,0,68.0,66-75,Caucasian,0
+786428,Male,0,90.0,76+,Caucasian,1
+172015,Female,1,48.0,41-55,Caucasian,1
+2867190,Male,0,77.0,76+,Asian,0
+1744887,Male,0,67.0,66-75,Caucasian,1
+3211257,Male,0,65.0,56-65,Caucasian,0
+335868,Female,1,72.0,66-75,Caucasian,0
