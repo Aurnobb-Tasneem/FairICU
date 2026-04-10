@@ -14,10 +14,11 @@ from sklearn.metrics import (
     accuracy_score, precision_score, recall_score, f1_score,
     roc_auc_score, average_precision_score, matthews_corrcoef,
     confusion_matrix, classification_report,
-    roc_curve, precision_recall_curve,
+    roc_curve, precision_recall_curve, brier_score_loss
 )
 from sklearn.calibration import calibration_curve
 from sklearn.model_selection import StratifiedKFold, cross_validate
+from sklearn.utils import resample
 
 from . import config
 
@@ -60,8 +61,66 @@ def compute_classification_metrics(
     if y_prob is not None:
         metrics["auc_roc"] = roc_auc_score(y_true, y_prob)
         metrics["auc_pr"] = average_precision_score(y_true, y_prob)
+        metrics["brier_score"] = brier_score_loss(y_true, y_prob)
+
+        # Expected Calibration Error (ECE)
+        n_bins = 10
+        bins = np.linspace(0.0, 1.0, n_bins + 1)
+        binids = np.digitize(y_prob, bins) - 1
+        ece = 0.0
+        for i in range(n_bins):
+            mask = binids == i
+            if np.sum(mask) > 0:
+                prob_mean = np.mean(y_prob[mask])
+                acc_mean = np.mean(y_true[mask])
+                ece += (np.abs(prob_mean - acc_mean) * np.sum(mask)) / len(y_prob)
+        metrics["ece"] = ece
 
     return metrics
+
+def compute_bootstrap_metrics(
+    y_true: np.ndarray,
+    y_prob: np.ndarray,
+    n_iterations: int = 1000,
+    threshold: float = 0.5,
+    random_state: int = 42
+) -> dict:
+    """Compute 95% Confidence Intervals using bootstrapping.
+    
+    Required for clinical ML publications to prove statistical significance.
+    """
+    metrics_dist = {
+        "auc_roc": [], "f1": [], "sensitivity": [], "specificity": []
+    }
+    
+    for i in range(n_iterations):
+        indices = resample(np.arange(len(y_true)), random_state=random_state + i)
+        y_true_b = y_true.iloc[indices] if isinstance(y_true, pd.Series) else y_true[indices]
+        y_prob_b = y_prob[indices]
+        y_pred_b = (y_prob_b >= threshold).astype(int)
+        
+        if len(np.unique(y_true_b)) < 2:
+            continue
+        
+        metrics_dist["auc_roc"].append(roc_auc_score(y_true_b, y_prob_b))
+        metrics_dist["f1"].append(f1_score(y_true_b, y_pred_b, zero_division=0))
+        
+        tn, fp, fn, tp = confusion_matrix(y_true_b, y_pred_b).ravel()
+        sens = tp / (tp + fn) if (tp + fn) > 0 else 0.0
+        spec = tn / (tn + fp) if (tn + fp) > 0 else 0.0
+        
+        metrics_dist["sensitivity"].append(sens)
+        metrics_dist["specificity"].append(spec)
+        
+    results = {}
+    for k, v in metrics_dist.items():
+        if len(v) > 0:
+            results[k] = {
+                "mean": np.mean(v),
+                "lower_ci": np.percentile(v, 2.5),
+                "upper_ci": np.percentile(v, 97.5)
+            }
+    return results
 
 
 # ============================================================
@@ -286,6 +345,62 @@ def plot_calibration_curve(
 
 
 # ============================================================
+# Decision Curve Analysis
+# ============================================================
+
+def plot_dca_curve(
+    models_dict: dict,
+    X_test: np.ndarray,
+    y_test: np.ndarray,
+    save_path: str | None = None,
+    figsize: tuple = None,
+) -> plt.Figure:
+    """Plot Decision Curve Analysis (Net Benefit).
+    
+    Essential for proving clinical utility in top-tier medical journals.
+    It shows the net benefit of model-guided intervention vs. treating all/none.
+    """
+    figsize = figsize or config.FIGURE_SIZE_SMALL
+    fig, ax = plt.subplots(figsize=figsize)
+    
+    thresholds = np.linspace(0.01, 0.99, 99)
+    n_samples = len(y_test)
+    prevalence = np.mean(y_test)
+    
+    # Treat All
+    net_benefit_all = prevalence - (1 - prevalence) * thresholds / (1 - thresholds)
+    ax.plot(thresholds, net_benefit_all, color='gray', lw=2, linestyle='--', label='Treat All')
+    
+    # Treat None
+    ax.plot(thresholds, np.zeros_like(thresholds), color='black', lw=2, label='Treat None')
+
+    for i, (name, model) in enumerate(models_dict.items()):
+        y_prob = model.predict_proba(X_test)[:, 1]
+        net_benefits = []
+        for thresh in thresholds:
+            y_pred = (y_prob >= thresh).astype(int)
+            # labels=[0, 1] ensures 2x2 matrix even if pred has 1 class
+            tn, fp, fn, tp = confusion_matrix(y_test, y_pred, labels=[0, 1]).ravel()
+            nb = (tp / n_samples) - (fp / n_samples) * (thresh / (1 - thresh))
+            net_benefits.append(nb)
+            
+        color = config.MODEL_COLORS[i % len(config.MODEL_COLORS)]
+        ax.plot(thresholds, net_benefits, lw=2.5, color=color, label=name)
+
+    ax.set_xlabel("Threshold Probability (%)", fontsize=12)
+    ax.set_ylabel("Net Benefit", fontsize=12)
+    ax.set_title("Decision Curve Analysis (Clinical Utility)", fontsize=14, fontweight="bold")
+    ax.set_ylim([-0.05, 0.4])
+    ax.set_xlim([0, 1.0])
+    ax.legend(loc="upper right", fontsize=10)
+    plt.tight_layout()
+
+    if save_path:
+        fig.savefig(save_path, dpi=config.FIGURE_DPI, bbox_inches="tight")
+    return fig
+
+
+# ============================================================
 # Model comparison
 # ============================================================
 
@@ -306,10 +421,11 @@ def compare_models(results_dict: dict) -> pd.DataFrame:
 
     df = pd.DataFrame(rows).set_index("Model")
 
-    # Keep only the main metrics
+    # Keep only the main metrics including the new clinical ones
     display_cols = [
         "accuracy", "precision", "recall", "f1",
         "specificity", "sensitivity", "mcc", "auc_roc", "auc_pr",
+        "brier_score", "ece"
     ]
     display_cols = [c for c in display_cols if c in df.columns]
 
