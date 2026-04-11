@@ -5,12 +5,9 @@ Call `set_plot_style()` at the top of every notebook to ensure consistent
 aesthetics across the entire project.
 """
 
-import os
-
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
-import matplotlib.ticker as mticker
 import seaborn as sns
 
 from . import config
@@ -204,39 +201,6 @@ def plot_class_distribution(
 
 
 # ============================================================
-# Feature importance
-# ============================================================
-
-def plot_feature_importance(
-    feature_names: list[str],
-    importances: np.ndarray,
-    title: str | None = None,
-    top_n: int = 20,
-    save_path: str | None = None,
-) -> plt.Figure:
-    """Horizontal bar chart of top N feature importances."""
-    df = pd.DataFrame({"feature": feature_names, "importance": importances})
-    df = df.nlargest(top_n, "importance")
-
-    fig, ax = plt.subplots(figsize=(10, max(6, top_n * 0.35)))
-    colors = sns.color_palette("viridis", n_colors=len(df))
-
-    ax.barh(
-        df["feature"], df["importance"],
-        color=colors, edgecolor="white", linewidth=0.5,
-    )
-    ax.set_xlabel("Importance", fontsize=12)
-    title = title or f"Top {top_n} Feature Importances"
-    ax.set_title(title, fontsize=14, fontweight="bold")
-    ax.invert_yaxis()
-    plt.tight_layout()
-
-    if save_path:
-        fig.savefig(save_path, dpi=config.FIGURE_DPI, bbox_inches="tight")
-    return fig
-
-
-# ============================================================
 # Boxplot grid
 # ============================================================
 
@@ -317,27 +281,3 @@ def create_styled_table(df: pd.DataFrame, precision: int = 4):
     return styler
 
 
-# ============================================================
-# Save helper
-# ============================================================
-
-def save_fig(fig: plt.Figure, name: str, subfolder: str = "", dpi: int | None = None) -> str:
-    """Save figure to FIGURES_DIR with consistent naming.
-
-    Args:
-        fig: matplotlib Figure.
-        name: Filename (without extension).
-        subfolder: Optional subfolder within FIGURES_DIR (e.g., 'eda').
-        dpi: Resolution.  Defaults to config.FIGURE_DPI.
-
-    Returns:
-        Full path to the saved file.
-    """
-    dpi = dpi or config.FIGURE_DPI
-    save_dir = os.path.join(config.FIGURES_DIR, subfolder) if subfolder else config.FIGURES_DIR
-    os.makedirs(save_dir, exist_ok=True)
-
-    filepath = os.path.join(save_dir, f"{name}.png")
-    fig.savefig(filepath, dpi=dpi, bbox_inches="tight", facecolor="white")
-    print(f"[visualization] Saved → {filepath}")
-    return filepath

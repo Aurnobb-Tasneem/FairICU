@@ -20,17 +20,6 @@ from . import config
 # Core loaders
 # ============================================================
 
-def load_raw_data() -> pd.DataFrame:
-    """Load the full eICU deterioration dataset (with all original columns).
-
-    Returns:
-        pd.DataFrame with 1 536 rows × 133+ columns.
-    """
-    df = pd.read_csv(config.RAW_DATA_PATH)
-    print(f"[data_loader] Loaded raw data: {df.shape[0]:,} rows × {df.shape[1]} cols")
-    return df
-
-
 def load_ml_data() -> pd.DataFrame:
     """Load the ML-ready dataset (numeric features + target only).
 

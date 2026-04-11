@@ -2,16 +2,13 @@
 preprocessing.py - Data transformation pipeline.
 
 Includes missing-value analysis, imputation, scaling, class balancing
-(SMOTE variants), feature selection, and correlation-based pruning.
+(SMOTE variants), correlation-based pruning, and feature engineering.
 """
 
 import numpy as np
 import pandas as pd
 from sklearn.impute import SimpleImputer, KNNImputer
 from sklearn.preprocessing import StandardScaler, MinMaxScaler, RobustScaler
-from sklearn.feature_selection import (
-    SelectKBest, mutual_info_classif, f_classif
-)
 from imblearn.over_sampling import SMOTE, ADASYN
 from imblearn.combine import SMOTETomek
 
@@ -176,75 +173,6 @@ def balance_classes(
 
 
 # ============================================================
-# Feature selection
-# ============================================================
-
-def select_features(
-    X: pd.DataFrame,
-    y: pd.Series,
-    method: str = "mutual_info",
-    k: int = 50,
-) -> tuple[pd.DataFrame, list[str], object]:
-    """Select top-k features using a scoring function.
-
-    Args:
-        X: Feature DataFrame.
-        y: Target Series.
-        method: 'mutual_info' or 'f_classif'.
-        k: Number of features to select.
-
-    Returns:
-        (X_selected, selected_feature_names, selector)
-    """
-    score_funcs = {
-        "mutual_info": mutual_info_classif,
-        "f_classif": f_classif,
-    }
-    if method not in score_funcs:
-        raise ValueError(f"Unknown method '{method}'. Choose from {list(score_funcs)}")
-
-    k = min(k, X.shape[1])
-    selector = SelectKBest(score_func=score_funcs[method], k=k)
-    X_selected = selector.fit_transform(X, y)
-
-    mask = selector.get_support()
-    selected_names = list(X.columns[mask])
-
-    X_selected = pd.DataFrame(X_selected, columns=selected_names, index=X.index)
-    print(f"[preprocessing] Selected {k} features via '{method}'.")
-    return X_selected, selected_names, selector
-
-
-def get_feature_scores(
-    X: pd.DataFrame,
-    y: pd.Series,
-    method: str = "mutual_info",
-) -> pd.DataFrame:
-    """Score all features and return a ranked DataFrame.
-
-    Returns:
-        DataFrame with columns ['feature', 'score'] sorted descending.
-    """
-    score_funcs = {
-        "mutual_info": mutual_info_classif,
-        "f_classif": f_classif,
-    }
-    func = score_funcs[method]
-
-    if method == "mutual_info":
-        scores = func(X, y, random_state=config.RANDOM_SEED)
-    else:
-        scores, _ = func(X, y)
-
-    result = pd.DataFrame({
-        "feature": X.columns,
-        "score": scores,
-    }).sort_values("score", ascending=False).reset_index(drop=True)
-
-    return result
-
-
-# ============================================================
 # Correlation-based pruning
 # ============================================================
 
@@ -275,74 +203,100 @@ def remove_correlated_features(
 
 
 # ============================================================
-# Full pipeline helper
+# Feature engineering
 # ============================================================
 
-def create_preprocessing_pipeline(
-    X_train: pd.DataFrame,
-    X_test: pd.DataFrame,
-    y_train: pd.Series,
-    impute: str = "median",
-    scale: str = "standard",
-    balance: str = "smote_tomek",
-    remove_corr: bool = True,
-    corr_threshold: float = 0.95,
-    select_k: int | None = None,
-) -> dict:
-    """Run the full preprocessing pipeline and return all artifacts.
+_LAB_NORMAL_RANGES = {
+    "lab_potassium_mean": (3.5, 5.0),
+    "lab_sodium_mean": (135, 145),
+    "lab_glucose_mean": (70, 180),
+    "lab_creatinine_mean": (0.6, 1.2),
+    "lab_bun_mean": (7, 20),
+    "lab_hgb_mean": (7.0, 17.0),
+    "lab_wbc_x_1000_mean": (4.5, 11.0),
+    "lab_platelets_x_1000_mean": (150, 400),
+    "lab_lactate_mean": (0.5, 2.0),
+    "lab_ph_mean": (7.35, 7.45),
+    "lab_bicarbonate_mean": (22, 28),
+}
+
+
+def engineer_features(X: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
+    """Create clinically meaningful derived features.
 
     Returns:
-        dict with keys:
-            'X_train', 'X_test', 'y_train' - transformed data
-            'imputer', 'scaler', 'selector' - fitted transformers
-            'dropped_corr_cols' - columns removed by correlation pruning
-            'feature_names' - final feature list
+        (X_engineered, new_feature_names)
     """
-    result = {}
+    X_eng = X.copy()
+    new_cols: list[str] = []
 
-    # 1. Imputation
-    X_train, imputer = impute_missing_values(X_train, strategy=impute)
-    if imputer is not None:
-        X_test = pd.DataFrame(
-            imputer.transform(X_test),
-            columns=X_test.columns,
-            index=X_test.index,
-        )
-    result["imputer"] = imputer
+    def _safe_div(num: pd.Series, denom: pd.Series) -> pd.Series:
+        result = num / denom.replace(0, np.nan)
+        return result.fillna(result.median())
 
-    # 2. Remove correlated features
-    if remove_corr:
-        X_train, dropped = remove_correlated_features(X_train, threshold=corr_threshold)
-        X_test = X_test.drop(columns=dropped)
-        result["dropped_corr_cols"] = dropped
-    else:
-        result["dropped_corr_cols"] = []
+    # Shock index = HR / SBP  (normal 0.5-0.7, >1.0 = shock)
+    if {"heartrate_mean", "systemicsystolic_mean"} <= set(X_eng.columns):
+        X_eng["shock_index"] = _safe_div(X_eng["heartrate_mean"], X_eng["systemicsystolic_mean"])
+        new_cols.append("shock_index")
 
-    # 3. Feature selection
-    if select_k is not None:
-        X_train, feature_names, selector = select_features(X_train, y_train, k=select_k)
-        X_test = pd.DataFrame(
-            selector.transform(X_test),
-            columns=feature_names,
-            index=X_test.index,
-        )
-        result["selector"] = selector
-    else:
-        feature_names = list(X_train.columns)
-        result["selector"] = None
+    # Modified shock index = HR / MAP
+    if {"heartrate_mean", "systemicmean_mean"} <= set(X_eng.columns):
+        X_eng["modified_shock_index"] = _safe_div(X_eng["heartrate_mean"], X_eng["systemicmean_mean"])
+        new_cols.append("modified_shock_index")
 
-    # 4. Scaling
-    X_train, X_test, scaler = scale_features(X_train, X_test, method=scale)
-    result["scaler"] = scaler
+    # Pulse pressure = SBP - DBP
+    if {"systemicsystolic_mean", "systemicdiastolic_mean"} <= set(X_eng.columns):
+        X_eng["pulse_pressure"] = X_eng["systemicsystolic_mean"] - X_eng["systemicdiastolic_mean"]
+        new_cols.append("pulse_pressure")
 
-    # 5. Balancing (training set only)
-    X_train, y_train = balance_classes(X_train, y_train, method=balance)
+    # Vital instability score: sum of normalized vital-sign std columns
+    std_cols = [c for c in X_eng.columns if c.endswith("_std") and not c.startswith("lab_")]
+    if std_cols:
+        std_data = X_eng[std_cols]
+        std_norm = (std_data - std_data.min()) / (std_data.max() - std_data.min() + 1e-8)
+        X_eng["vital_instability_score"] = std_norm.sum(axis=1)
+        new_cols.append("vital_instability_score")
 
-    result["X_train"] = X_train
-    result["X_test"] = X_test
-    result["y_train"] = y_train
-    result["feature_names"] = feature_names
+    # Trend instability score: sum of absolute vital trends
+    trend_cols = [c for c in X_eng.columns if c.endswith("_trend") and not c.startswith("lab_")]
+    if trend_cols:
+        X_eng["trend_instability_score"] = X_eng[trend_cols].abs().sum(axis=1)
+        new_cols.append("trend_instability_score")
 
-    print(f"\n[preprocessing] Pipeline complete.")
-    print(f"  Final X_train: {X_train.shape}  |  X_test: {X_test.shape}")
-    return result
+    # Lab abnormality count
+    abnormal_count = pd.Series(0, index=X_eng.index)
+    for lab, (low, high) in _LAB_NORMAL_RANGES.items():
+        if lab in X_eng.columns:
+            abnormal_count += ((X_eng[lab] < low) | (X_eng[lab] > high)).astype(int)
+    X_eng["lab_abnormality_count"] = abnormal_count
+    new_cols.append("lab_abnormality_count")
+
+    # BUN / Creatinine ratio
+    if {"lab_bun_mean", "lab_creatinine_mean"} <= set(X_eng.columns):
+        X_eng["bun_creatinine_ratio"] = _safe_div(X_eng["lab_bun_mean"], X_eng["lab_creatinine_mean"])
+        new_cols.append("bun_creatinine_ratio")
+
+    # PaO2/FiO2 ratio (P/F ratio) — respiratory function
+    if {"lab_pao2_mean", "lab_fio2_mean"} <= set(X_eng.columns):
+        X_eng["pf_ratio"] = _safe_div(X_eng["lab_pao2_mean"], X_eng["lab_fio2_mean"] / 100)
+        X_eng["pf_ratio"] = X_eng["pf_ratio"].clip(0, 700)
+        new_cols.append("pf_ratio")
+
+    # Heart rate coefficient of variation
+    if {"heartrate_std", "heartrate_mean"} <= set(X_eng.columns):
+        X_eng["hr_coefficient_of_variation"] = _safe_div(X_eng["heartrate_std"], X_eng["heartrate_mean"])
+        new_cols.append("hr_coefficient_of_variation")
+
+    # MAP coefficient of variation
+    if {"systemicmean_std", "systemicmean_mean"} <= set(X_eng.columns):
+        X_eng["map_coefficient_of_variation"] = _safe_div(X_eng["systemicmean_std"], X_eng["systemicmean_mean"])
+        new_cols.append("map_coefficient_of_variation")
+
+    # Clean up inf/NaN
+    X_eng = X_eng.replace([np.inf, -np.inf], np.nan)
+    X_eng = X_eng.fillna(X_eng.median())
+
+    print(f"[preprocessing] Engineered {len(new_cols)} features: {new_cols}")
+    return X_eng, new_cols
+
+

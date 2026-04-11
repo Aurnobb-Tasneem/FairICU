@@ -17,7 +17,6 @@ from sklearn.metrics import (
     roc_curve, precision_recall_curve, brier_score_loss
 )
 from sklearn.calibration import calibration_curve
-from sklearn.model_selection import StratifiedKFold, cross_validate
 from sklearn.utils import resample
 
 from . import config
@@ -120,48 +119,6 @@ def compute_bootstrap_metrics(
                 "lower_ci": np.percentile(v, 2.5),
                 "upper_ci": np.percentile(v, 97.5)
             }
-    return results
-
-
-# ============================================================
-# Cross-validation
-# ============================================================
-
-def compute_cross_validation_scores(
-    model,
-    X: np.ndarray,
-    y: np.ndarray,
-    cv: int | None = None,
-    scoring: list[str] | None = None,
-) -> dict:
-    """Run stratified k-fold cross-validation and return mean ± std for each metric.
-
-    Returns:
-        dict of {'metric_name': {'mean': float, 'std': float, 'scores': list}}
-    """
-    cv = cv or config.CV_FOLDS
-    scoring = scoring or ["accuracy", "precision", "recall", "f1", "roc_auc"]
-
-    skf = StratifiedKFold(n_splits=cv, shuffle=True, random_state=config.RANDOM_SEED)
-    cv_results = cross_validate(
-        model, X, y,
-        cv=skf,
-        scoring=scoring,
-        return_train_score=False,
-        n_jobs=-1,
-    )
-
-    results = {}
-    for metric in scoring:
-        key = f"test_{metric}"
-        scores = cv_results[key]
-        results[metric] = {
-            "mean": float(np.mean(scores)),
-            "std": float(np.std(scores)),
-            "scores": scores.tolist(),
-        }
-        print(f"  {metric}: {np.mean(scores):.4f} ± {np.std(scores):.4f}")
-
     return results
 
 
@@ -276,38 +233,6 @@ def plot_confusion_matrix(
     ax.set_title(f"{model_name}", fontsize=12, fontweight="bold")
 
     if save_path and fig is not None:
-        fig.savefig(save_path, dpi=config.FIGURE_DPI, bbox_inches="tight")
-    return fig
-
-
-def plot_confusion_matrices_grid(
-    models_dict: dict,
-    X_test: np.ndarray,
-    y_test: np.ndarray,
-    save_path: str | None = None,
-) -> plt.Figure:
-    """Plot confusion matrices for all models in a grid layout."""
-    n = len(models_dict)
-    ncols = min(n, 4)
-    nrows = (n + ncols - 1) // ncols
-    fig, axes = plt.subplots(nrows, ncols, figsize=(5 * ncols, 4.5 * nrows))
-
-    if n == 1:
-        axes = np.array([axes])
-    axes = axes.flatten()
-
-    for i, (name, model) in enumerate(models_dict.items()):
-        y_pred = model.predict(X_test)
-        plot_confusion_matrix(y_test, y_pred, model_name=name, ax=axes[i])
-
-    # Hide unused axes
-    for j in range(n, len(axes)):
-        axes[j].set_visible(False)
-
-    fig.suptitle("Confusion Matrices — All Models", fontsize=16, fontweight="bold", y=1.02)
-    plt.tight_layout()
-
-    if save_path:
         fig.savefig(save_path, dpi=config.FIGURE_DPI, bbox_inches="tight")
     return fig
 
